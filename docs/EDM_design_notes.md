@@ -823,7 +823,7 @@ The thresholds (4 shorts, 64 fast, x16) are first guesses to tune on the machine
 
 ## 30. Arduino link Rev A (2026-12-28)
 
-`control/firmware/arduino_link/`: three new files and a small patch for the user's ArduinoEDM sketch. Applied on 2026-12-28 to the local folder `Documents/Arduino/ArduinoEDM`, not committed or pushed. The earlier files are in
+`control/firmware/arduino_link/`: three new files and a small patch for the user's ArduinoEDM sketch. Applied on 2026-12-28 to the local folder `Documents/Arduino/ArduinoEDM`, on GitHub since 2026-12-29. The earlier files are in
 `EDM_Power-backups/ArduinoEDM-before-link-2026-12-28`. **Never run on hardware.** Commands and first tests are in its README.
 
 - **D12 is raised only during a cut**, and drops for STOP, a motion fault, servo alarm, limit switch, load cell force, lost panel (2 s), lost Pico (0.5 s), supply fault or finished depth.
@@ -844,7 +844,7 @@ The thresholds (4 shorts, 64 fast, x16) are first guesses to tune on the machine
 
 ![Cut screen during a simulated cut](images/32-panel-cut-screen.png)
 
-Added to the local folder `Documents/Arduino/ArduinoEDM/edm_panel_qtpy` (not committed or pushed): `src/cut_screen.py`, `ui/cut_screen.ui`, and small changes to
+Added to the local folder `Documents/Arduino/ArduinoEDM/edm_panel_qtpy` (on GitHub since 2026-12-29): `src/cut_screen.py`, `ui/cut_screen.ui`, and small changes to
 `app_v2_fixed.py` and `edm_serial.py`. The earlier panel is in `EDM_Power-backups/edm_panel_qtpy-before-cut-screen-2026-12-28`. **Never used with the real machine.**
 
 - START sends every value on the screen and asks for the cut only after all are accepted. Any STOP in between cancels it.
