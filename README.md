@@ -37,4 +37,9 @@ Parts lists are the `*_parts_list.csv` files in each folder.
 Schematics and boards pass KiCad's checks, and the firmware passes its tests in simulation. No board has been ordered. Known open issues are in the design notes, which also keep
 superseded versions for the record: later sections override earlier ones.
 
+## Licence
+
+Copyright (C) 2026 gomond. Licensed under the [GNU General Public License v3.0](LICENSE): you may use, change and share this,
+as long as you share your versions under the same licence. It comes with **no warranty of any kind**.
+
 Designed with help from Claude (Anthropic).
