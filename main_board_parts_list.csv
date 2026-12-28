@@ -1,0 +1,58 @@
+﻿Part,Value,References,Quantity,Approx US$ each,Approx US$ total,Footprint
+"Littelfuse 142.5631.5402 (BF1, 40 A 58 V DC)",40A,F901,1,4.7,4.70,EDM:Fuse_BF1_M5_P30mm
+HCPL-3120-000E,HCPL-3120,U908,1,3.35,3.35,Package_DIP:DIP-8_W7.62mm
+TDK B59215J0130A020,22R PTC 60V,TH901,1,2.63,2.63,EDM:PTC_TDK_J21x_P10mm
+Bourns CSS4J-4026R-1L00F,1mR,R909,1,2.4,2.40,Resistor_SMD:R_Shunt_Isabellenhuette_BVR4026
+INA240A1DR,INA240A1,U907,1,1.37,1.37,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+B1215S-1WR3 or Murata MEE1S1215SC,B1215S-1WR3,U909,1,1.0,1.00,Converter_DCDC:Converter_DCDC_Murata_MEE1SxxxxSC_THT
+M3 hole,M3,H1 H2 H3 H4,4,,,MountingHole:MountingHole_3.2mm_M3
+"Two M5 bolts, nuts and ring lugs",35V supply,J1,1,,,EDM:BoltTerminal_M5_1x02_P18mm
+"Two M5 bolts, nuts and ring lugs",Electrode / work,J2,1,,,EDM:BoltTerminal_M5_1x02_P18mm
+"1x14 2.54mm pin header, any make",Control,J3,1,,,Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical
+"1x17 2.54mm pin header, any make",Status,J4,1,,,Connector_PinHeader_2.54mm:PinHeader_1x17_P2.54mm_Vertical
+2x5 2.54mm boxed IDC header,"Board 1: ch 1, 2",J11,1,,,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+2x5 2.54mm boxed IDC header,"Board 2: ch 3, 4",J12,1,,,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+2x5 2.54mm boxed IDC header,"Board 3: ch 5, 6",J13,1,,,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+2x5 2.54mm boxed IDC header,"Board 4: ch 7, 8",J14,1,,,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+Phoenix 1715734 or any 3-way 5.08mm,Board 1 power,J21,1,,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
+Phoenix 1715734 or any 3-way 5.08mm,Board 2 power,J22,1,,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
+Phoenix 1715734 or any 3-way 5.08mm,Board 3 power,J23,1,,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
+Phoenix 1715734 or any 3-way 5.08mm,Board 4 power,J24,1,,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
+"100nF 50V X7R 0805, any make",100nF,C901 C902 C903 C904 C907 C909 C911 C914 C915,9,,,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+"4.7nF 50V X7R 0805, any make",4.7nF,C905,1,,,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+"10pF 50V C0G 0805, any make",10pF,C906,1,,,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+"4.7uF 25V X7R 1206, any make",4.7uF,C908,1,,,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder
+"1uF 50V X7R 1206, any make",1uF,C910,1,,,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder
+"10nF 50V X7R 0805, any make",10nF,C912 C913,2,,,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+"3 mm red LED, any make",Red TRIP,D901,1,,,LED_THT:LED_D3.0mm
+BAT54C,BAT54C,D902 D903 D904 D905,4,,,Package_TO_SOT_SMD:SOT-23
+1N4148W,1N4148,D906,1,,,Diode_SMD:D_SOD-123
+1.5KE100CA (Littelfuse or other),1.5KE100CA,D907,1,,,Diode_THT:D_DO-201AE_P15.24mm_Horizontal
+BZT52C18,18V,D908,1,,,Diode_SMD:D_SOD-123
+Phoenix 1715721 or any 2-way 5.08mm,E-stop / oil / thermostat,J901,1,,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+Phoenix 1715721 or any 2-way 5.08mm,Contactor coil,J902,1,,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+Phoenix 1715721 or any 2-way 5.08mm,NTC 10k B3950,J903,1,,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+Songle SRD-12VDC-SL-A,SRD-12VDC-SL-A,K901 K902,2,,,Relay_THT:Relay_SPST_SANYOU_SRD_Series_Form_A
+MMBT3904,MMBT3904,Q901 Q902 Q904,3,,,Package_TO_SOT_SMD:SOT-23
+"CM200DY-12H (on hand). Also 2 x M5 bolts with ring lugs, and a 2-way 5.08mm terminal for G and E",CM200DY-12H (one half),Q903,1,,,EDM:IGBT_Module_Wires_M5
+"0805 1% 0.125W, any make",10k,R901 R902 R903 R904 R908 R920 R922 R928 R932 R938 R940 R945,12,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",1k,R905 R910 R924 R926 R933 R936 R944,7,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",330R,R906,1,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",4k7,R907 R929 R937,3,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",47k,R911 R912 R913 R914 R915 R916 R917 R918,8,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"390k 1% 1206 200V, any make",390k 200V,R919,1,,,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+"0805 1% 0.125W, any make",10k7,R921,1,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",56k,R923,1,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",12k,R925,1,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",40k2,R927,1,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",100k,R930 R931 R939 R941 R942,5,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",10R,R935,1,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",7k15,R934,1,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",7k87,R943,1,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"2k7 1% 1206, any make",2k7,R946,1,,,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+"6 mm tactile switch, any make",RESET,SW901,1,,,Button_Switch_THT:SW_PUSH_6mm
+SN74HC32DR,74HC32,U901 U902,2,,,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+SN74HC00DR,74HC00,U903,1,,,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+MCP130T-300I/TT,MCP130T-300,U904,1,,,Package_TO_SOT_SMD:SOT-23
+LM339DR,LM339,U905,1,,,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+LM393DR,LM393,U906 U910,2,,,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm

@@ -1,0 +1,40 @@
+// Tests of the Arduino link. Usage: node link_check.mjs logic.wasm edm_pulse.pio.h arduino.wasm [test name]
+import { Rig } from './rig.mjs';
+import { Machine, CY, S, F, STOP } from '../pico_firmware/machine.mjs';
+const only = process.argv[5];
+let fails = 0; const check = (n, ok, i = '') => { if (!ok) fails++; console.log((ok ? 'ok   ' : 'FAIL ') + n + (i !== '' ? '  [' + i + ']' : '')); };
+const test = (n, f) => { if (only && n !== only) return; try { f(n); } catch (e) { check(n, false, 'crash ' + e.stack); } };
+const list = []; const T = (n, f) => { list.push(n); test(n, f); };
+
+T('cut', n => { const r = new Rig({ gap: 60 }); check(n + ': supply ready after PSU_RESET and PSU_SET', r.up(), r.psu().join()); check(n + ': D12 low until the cut starts', r.cut === 0); check(n + ': starts', r.go(), r.psu().join());
+  const a = r.pos, w = r.work; r.minGap = 1e9; let gs = [], sh = 0; let asked = 0; for (let i = 0; i < 40; i++) { r.wait(100000); if (i > 15) asked += +r.psu()[15] * 0.25; if (i === 15) r.p15 = r.pos; if (i > 15) gs.push(r.gap); if (r.gap <= 0) sh++; } const av = gs.reduce((x, y) => x + y, 0) / gs.length;
+  check(n + ': feeds and erodes', r.pos < a - 20 && r.work < w - 20 && r.m.st === S.RUN, `moved ${(a - r.pos).toFixed(0)} um, eroded ${(w - r.work).toFixed(0)} um`); check(n + ': gap held', Math.min(...gs) > 3 && Math.max(...gs) < 80, `${Math.min(...gs).toFixed(0)} to ${Math.max(...gs).toFixed(0)} um, average ${av.toFixed(0)}`); check(n + ': moves at the speed it asked for', Math.abs((r.p15 - r.pos) / asked - 1) < 0.25, `${(r.p15 - r.pos).toFixed(0)} um, asked ${asked.toFixed(0)}`); check(n + ': PSU line', r.psu().length === 18 && r.psu()[2] === 'RUN' && r.psu()[6] === 'ON', r.psu().join());
+  const t = r.us; const k = r.cmd('STOP'); check(n + ': STOP ends it', k.startsWith('ACK') && r.cut === 0 && !r.a.a_en()); r.wait(1000); check(n + ': Pico knows it was stopped', r.m.st === S.READY && r.m.stop === 'SPARK_EN', r.m.stop); const p = r.pos, q = r.m.pulses.length; r.wait(500000); check(n + ': nothing moves or sparks after STOP', r.pos === p && r.m.pulses.length === q); });
+T('depth', n => { const r = new Rig({ gap: 30 }); r.up(); r.cmd('PSU_DEPTH', 19900); r.go(); const ok = r.wait(12000000, () => r.cut === 0); check(n, ok && r.evt('CUT_END,INFO,DEPTH').length === 1 && Math.abs(r.pos - 19900) < 45, `stopped at ${(r.pos / 1000).toFixed(3)} mm`); r.wait(150000); check(n + ': refuses to start again there', r.cmd('PSU_CUT', 1).includes('already at depth')); });
+T('short', n => { const r = new Rig({ gap: 40 }); r.up(); r.go(); r.wait(500000); r.work = r.pos + 30; const p = r.pos; r.wait(100000); let fed = r.pos < p - 5; r.wait(2000000, () => r.gap > 0 && r.m.st === S.RUN); check(n + ': retracts and recovers', !fed && r.gap > 0 && r.m.st === S.RUN && r.cut === 1, `gap ${r.gap.toFixed(0)} um`); r.wait(1500000); check(n + ': cutting again', r.m.st === S.RUN && r.a.a_en() === 1); });
+T('stuck short', n => { const r = new Rig({ gap: 40 }); r.up(); r.go(); r.dirt = 1; const p = r.pos, t = r.us; const ok = r.wait(12000000, () => r.cut === 0); check(n + ': gives up and stops', ok && r.evt('CUT_END,WARN,SHORT').length === 1 && r.pos > p, `after ${((r.us - t) / 1e6).toFixed(1)} s, ${((r.pos - p) / 1000).toFixed(1)} mm back`); });
+const end = (n, act, why, ms, extra) => T(n, k => { const r = new Rig({ gap: 40 }); r.up(); r.go(); const st = r.m.st, t = r.us; act(r); const lim = r.us + 3e6; let last = r.us; while (r.us < lim) { r.step(); if (r.m.gateOn()) last = r.us; if (r.us - last > 300000 && r.cut === 0) break; } const p = r.pos; if (r.frozen) r.frozen = 0; r.wait(300000);
+  check(k, st === S.RUN && r.cut === 0 && (last - t) / 1000 <= ms && (!why || r.evt(why).length >= 1) && r.pos === p && !r.m.gateOn() && (!extra || extra(r)), `sparks off ${((last - t) / 1000).toFixed(1)} ms later; ${r.evt('PSU').pop() || ''}`); });
+end('trip', r => { r.m.trip = 1; }, 'WARN,PSU fault=TRIP', 1);
+end('channel fault', r => { r.m.faults = 2; }, 'WARN,PSU fault=CHANNEL', 1);
+end('servo alarm', r => r.a.a_pin(7, 0), 'WARN,MACHINE', 2);
+end('limit switch', r => r.a.a_pin(9, 1), 'WARN,LIMIT', 2);
+end('panel lost', r => { r.panel = 0; }, 'WARN,MACHINE', 2600);
+end('cable pulled', r => { r.cable = 0; }, 'WARN,LINK', 510);
+end('sketch frozen', r => { r.frozen = 1; }, 0, 620, r => r.m.stop !== 'NONE');
+end('load cell force', r => r.a.a_grams(80), 'WARN,FORCE', 1500);
+end('letter s', r => r.type('s\n'), 'WARN,MACHINE', 3);
+end('panel RESET', r => r.type('CMD,900,RESET\n'), 'WARN,MACHINE', 3);
+end('PSU_CUT 0', r => r.type('CMD,900,PSU_CUT,0\n'), 'INFO,STOP', 3);
+end('cycle done', r => r.type('CMD,900,CYCLE_DONE,1\n'), 'WARN,MACHINE', 3);
+end('STOP right behind a heartbeat', r => r.type('HB,1\nCMD,900,STOP\n'), 'WARN,MACHINE', 3);
+T('junk line', n => { const r = new Rig({ gap: 40 }); r.up(); const k = r.lines.length; r.type('CMDh,1\nHBh\n'); r.wait(100000); check(n + ': rest of a bad line is not read as letters', r.lines.slice(k).filter(l => !/^(STAT|PSU|ACK),/.test(l)).every(l => l.includes('BAD_FORMAT')) && r.lines.slice(k).filter(l => l.includes('BAD_FORMAT')).length === 2 && r.cmd('GET_STATUS').startsWith('ACK')); });
+T('refusals', n => { const r = new Rig({ gap: 40 }); r.wait(700000); const no = (w, ...c) => { const a = r.cmd(...c); check(`${n}: ${c.join(' ')}`, a.startsWith('ERR') && a.includes(w) && r.cut === 0, a); };
+  no('send PSU_SET first', 'PSU_CUT', 1); r.cmd('PSU_SET', 20, 40, 50, 4, 200); no('not ready', 'PSU_CUT', 1); r.wait(1000); check(n + ': supply never resets by itself', r.m.rstSeen === 0 && r.m.st === S.LOCKED); no('OUT_OF_RANGE', 'PSU_SET', 2001, 50, 50, 1, 100); no('BAD_ARG', 'PSU_SET', 20, 50, '5x', 1, 100); no('BAD_ARG', 'PSU_DEPTH'); no('UNKNOWN_OP', 'PSU_FOO');
+  r.up(); r.a.a_home(0); no('home first', 'PSU_CUT', 1); r.a.a_home(1); r.cmd('SIM', 1); no('SIM off', 'PSU_CUT', 1); r.cmd('SIM', 0); check(n + ': starts when all is right', r.go());
+  for (const c of [['MOVE', 5], ['JOG', 1], ['HOME'], ['SIM', 1], ['TARE'], ['FEED_DIR', 0]]) { const a = r.cmd(...c); check(`${n}: ${c[0]} during a cut`, a.includes('cutting') && r.cut === 1, a); } r.type('h\n'); r.type('m5\n'); r.wait(50000); check(n + ': letters during a cut', r.cut === 1 && r.m.st === S.RUN && r.lines.some(l => l.includes('Command ignored: cutting'))); check(n + ': PSU_RESET during a cut', r.cmd('PSU_RESET').includes('stop first')); check(n + ': new settings during a cut', r.cmd('PSU_SET', 50, 100, 30, 2, 200).startsWith('ACK')); r.wait(200000); check(n + ': still cutting', r.m.st === S.RUN && r.cut === 1); });
+T('no panel', n => { const r = new Rig({ gap: 40 }); r.up(); r.panel = 0; r.wait(2500000); check(n + ': will not start without the panel heartbeat', r.cmd('PSU_CUT', 1).includes('heartbeat') && r.cut === 0); });
+T('noisy cable', n => { const r = new Rig({ gap: 40, seed: 11 }); r.up(); r.noise = 0.004; const ok = r.go(); r.wait(3000000); check(n + ': bad messages are thrown away and the cut goes on', ok && r.cut === 1 && r.m.st === S.RUN && +r.psu()[17] > 0, `${r.psu()[17]} damaged lines`); });
+T('long hold', n => { const r = new Rig({ gap: 12, spark: 0 }); r.up(); r.go(); r.wait(5000000); check(n + ': no false stall while holding for 5 s', r.a.a_fault() === 0 && r.cut === 1); const h = r.pos; r.wait(3000000); check(n + ': really was holding', Math.abs(r.pos - h) <= 10, `${Math.abs(r.pos - h)} um in 3 s`); r.work -= 300; r.wait(1000000); check(n + ': no false stall when it feeds again', r.a.a_fault() === 0 && r.pos < h - 20 && r.cut === 1, `moved ${h - r.pos} um`); r.spark = 0.004; r.wait(2500000); check(n + ': feeds again afterwards', r.a.a_fault() === 0 && r.m.st === S.RUN); });
+T('fast step limit', n => { const r = new Rig({ gap: 400 }); r.up(); r.go(); const s = r.a.a_steps(); r.wait(2000000); const v = (s - r.a.a_steps()) / 2; check(n + ': approach stays at 40 steps/s', v > 30 && v <= 41, v + ' steps/s'); });
+if (only === 'list') console.log(list.join('\n')); else { if (!list.includes(only) && only) check('unknown test ' + only, false); process.exit(fails ? 1 : 0); }

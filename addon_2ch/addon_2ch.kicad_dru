@@ -1,0 +1,10 @@
+(version 1)
+# Electrode side runs up to about 120 V from the control side
+(rule "electrode side to control side" (condition "A.NetClass == 'ELEC' && B.NetClass == 'CTRL'") (constraint clearance (min 1.5mm)))
+(rule "machining bus to control side" (condition "A.NetClass == 'MACH' && B.NetClass == 'CTRL'") (constraint clearance (min 1.5mm)))
+(rule "electrode side to supply" (condition "A.NetClass == 'ELEC' && B.NetClass == 'PWR'") (constraint clearance (min 0.8mm)))
+(rule "machining bus to electrode side" (condition "A.NetClass == 'MACH' && B.NetClass == 'ELEC'") (constraint clearance (min 0.8mm)))
+(rule "machining bus to supply" (condition "A.NetClass == 'MACH' && B.NetClass == 'PWR'") (constraint clearance (min 0.8mm)))
+(rule "supply to control side" (condition "A.NetClass == 'PWR' && B.NetClass == 'CTRL'") (constraint clearance (min 0.45mm)))
+# Pin spacing inside a part cannot be changed: TO-220 pins are 0.63 mm apart, U103 pins 0.79 mm
+(rule "pins of one part" (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.NetClass != B.NetClass") (constraint clearance (min 0.6mm)))

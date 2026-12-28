@@ -1,0 +1,32 @@
+Refs,Qty,Value,Part,Footprint
+A1,1,Raspberry Pi Pico,"Raspberry Pi Pico (RP2040, not Pico 2), with 2 x 20-way 2.54mm sockets",Module:RaspberryPi_Pico_Common_THT
+C1,1,470uF 25V,"470uF 25V 105C 10mm, any make",Capacitor_THT:CP_Radial_D10.0mm_P5.00mm
+C2 C3 C4 C5,4,10uF,"10uF 25V X7R 1206, any make",Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder
+C6 C7 C8,3,100pF,"100pF 50V C0G 0805, any make",Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+C9 C10 C11 C12 C13 C14,6,100nF,"100nF 50V X7R 0805, any make",Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+D1,1,SMBJ15A,SMBJ15A,Diode_SMD:D_SMB_Handsoldering
+D2,1,SS14,SS14,Diode_SMD:D_SMA_Handsoldering
+D3 D4 D5,3,BAT54S,BAT54S,Package_TO_SOT_SMD:SOT-23
+D6,1,Power,"3 mm green LED, any make",LED_THT:LED_D3.0mm
+D7,1,Sparks on,"3 mm red LED, any make",LED_THT:LED_D3.0mm
+D8,1,Status,"3 mm yellow LED, any make",LED_THT:LED_D3.0mm
+F1,1,2A hold,"Bourns MF-RHT200-0 or -2 (2 A, 16 V)",Fuse:Fuse_Bourns_MF-RHT200
+H1 H2 H3 H4,4,M3,M3 hole,MountingHole:MountingHole_3.2mm_M3
+J1,1,12V DC 5A IN,Phoenix 1715721 or any 2-way 5.08mm,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+J2,1,Ignition board,2x5 2.54mm boxed IDC header,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+J3,1,Main J3,"1x14 2.54mm pin header, any make",Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical
+J4,1,Main J4,"1x17 2.54mm pin header, any make",Connector_PinHeader_2.54mm:PinHeader_1x17_P2.54mm_Vertical
+J5,1,To Arduino UNO R4,"Molex KK 254 6-way locking header, 22-27-2061",Connector_Molex:Molex_KK-254_AE-6410-06A_1x06_P2.54mm_Vertical
+Q1,1,MMBT3904,MMBT3904,Package_TO_SOT_SMD:SOT-23
+R1,1,2k2,"0805 1% 0.125W, any make",Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+R2 R10 R12 R16 R17,5,10k,"0805 1% 0.125W, any make",Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+R3,1,100k,"0805 1% 0.125W, any make",Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+R4 R5 R6 R7 R8 R9 R14 R15 R18 R19 R20 R21 R22,13,1k,"0805 1% 0.125W, any make",Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+R11 R13,2,4k7,"0805 1% 0.125W, any make",Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+RN1 RN2 RN3,3,4x100R,"4 x 100R array 1206 (4x0603) 5%, any make",Resistor_SMD:R_Array_Convex_4x0603
+RN4 RN5,2,4x100k,"4 x 100k array 1206 (4x0603) 5%, any make",Resistor_SMD:R_Array_Convex_4x0603
+U1,1,R-78E5.0-0.5,RECOM R-78E5.0-0.5,Converter_DCDC:Converter_DCDC_RECOM_R-78E-0.5_THT
+U2,1,TLV1117LV33,TI TLV1117LV33DCYT or DCYR (not AMS1117),Package_TO_SOT_SMD:SOT-223-3_TabPin2
+U3,1,ISO6742F,ISO6742FDWR,Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+U4 U5,2,74AHC541,SN74AHC541DWR,Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm
+U6 U7,2,74HC165,SN74HC165DR,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm

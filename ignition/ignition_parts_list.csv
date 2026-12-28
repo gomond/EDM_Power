@@ -1,0 +1,44 @@
+Part,Value,References,Qty,Footprint
+"1uF 250V DC film 15mm, any make",1uF film,C1,1,Capacitor_THT:C_Rect_L18.0mm_W9.0mm_P15.00mm_FKS3_FKP3
+"100uF 200V 105C low-ESR 16mm, any make",100uF 200V,C2,1,Capacitor_THT:CP_Radial_D16.0mm_P7.50mm
+"1uF 50V X7R 1206, any make",1uF,C3,1,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder
+"4.7uF 25V X7R 1206, any make",4.7uF,C4,1,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder
+"100nF 50V X7R 0805, any make",100nF,C5 C6,2,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+"10pF 50V C0G 0805, any make",10pF,C7,1,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+"470pF 50V C0G 0805, any make",470pF,C8,1,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+UF5404,UF5404,D1 D2,2,Diode_THT:D_DO-201AD_P15.24mm_Horizontal
+"3 mm red LED, any make",Charged,D3,1,LED_THT:LED_D3.0mm
+BZT52C18,18V,D4,1,Diode_SMD:D_SOD-123
+BAT54S,BAT54S,D5,1,Package_TO_SOT_SMD:SOT-23
+1N4148W,1N4148W,D6,1,Diode_SMD:D_SOD-123
+"Schurter 0001.2502 (630 mA T, 300 V DC) in two clips",630mA T,F1,1,Fuse:Fuseholder_Clip-5x20mm_Littelfuse_111_Inline_P20.00x5.00mm_D1.05mm_Horizontal
+M3 hole,M3,H1 H2 H3 H4,4,MountingHole:MountingHole_3.2mm_M3
+2x5 2.54mm boxed IDC header,To control board,J1,1,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+Phoenix 1715721 or any 2-way 5.08mm,120V DC IN,J2,1,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+Phoenix 1715721 or any 2-way 5.08mm,75R 50W off board,J3,1,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+Phoenix 1715721 or any 2-way 5.08mm,ELECTRODE / 0V,J4,1,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+IRF640NPBF,IRF640N,Q1,1,Package_TO_SOT_THT:TO-220-3_Vertical
+MMBT3904,MMBT3904,Q2 Q3,2,Package_TO_SOT_SMD:SOT-23
+"22k 2W metal film, any make",22k 2W,R1,1,Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal
+"0805 1% 0.125W, any make",2k2,R10 R14,2,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",4k7,R11,1,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"49k9 1% 1206 200V, any make",49k9,R12 R13,2,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+"0805 1% 0.125W, any make",12k,R15,1,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",4k3,R16,1,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",100k,R17,1,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",330R,R18,1,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"10k 3W metal oxide, any make",10k 3W,R2,1,Resistor_THT:R_Axial_DIN0617_L17.0mm_D6.0mm_P20.32mm_Horizontal
+"0805 1% 0.125W, any make",22R,R3,1,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"0805 1% 0.125W, any make",10k,R4 R7 R8,3,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+"2k7 1% 1206, any make",2k7,R5,1,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+"1k 1% 1206, any make",1k,R6,1,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+"0805 1% 0.125W, any make",6k8,R9,1,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+HCPL-3120-000E,HCPL-3120,U1,1,Package_DIP:DIP-8_W7.62mm
+B1215S-1WR3 or Murata MEE1S1215SC,B1215S-1WR3,U2,1,Converter_DCDC:Converter_DCDC_Murata_MEE1SxxxxSC_THT
+SN74HC132DR,74HC132,U3,1,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+TLV3201AIDBVR,TLV3201,U4,1,Package_TO_SOT_SMD:SOT-23-5
+"75R 50W aluminium-cased wirewound (HS50 / RH50 type), any make",75R 50W,off board or loose,1,
+"Normally closed 90 C thermostat (KSD9700 or KSD301 type), in the E-stop loop",90C NC,off board or loose,1,
+"Heatsink for the 75R resistor: heatsink C in the case (case/case_parts_list.csv), or any 1.5 C/W or better",heatsink,off board or loose,1,
+5x20 mm PCB fuse clips (Littelfuse 111 type),clips for F1,off board or loose,2,
+Clip-on TO-220 heatsink for Q1 (live at 120 V),heatsink,off board or loose,1,

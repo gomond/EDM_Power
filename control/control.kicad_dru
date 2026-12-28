@@ -1,0 +1,4 @@
+(version 1)
+# The Arduino side is isolated from the EDM side. Keep 3 mm between them everywhere, planes included
+(rule "Arduino side to EDM side" (condition "A.NetClass == 'UNO' && B.NetClass != 'UNO'") (constraint clearance (min 3mm)))
+(rule "12 V supply to signals" (condition "A.NetClass == 'PWR' && B.NetClass != 'PWR'") (constraint clearance (min 0.17mm)))

@@ -1,0 +1,8678 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\gomond\\OneDrive\\Documents\\KiCad\\EDM_Power\\addon_2ch\\addon_2ch.kicad_sch")
+		(date "2026-12-28T18:16:31")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "EDM 2-channel add-on board (2 x 5 A)")
+				(company)
+				(rev "B")
+				(date "2026-12-28")
+				(source "addon_2ch.kicad_sch")
+				(comment
+					(number "1")
+					(value "DRAFT - simulated with generic models, not built. TBD parts still to be selected")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/Channel A/")
+			(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			(title_block
+				(title "EDM machining channel (5 A)")
+				(company)
+				(rev "B")
+				(date "2026-12-28")
+				(source "machining_channel.kicad_sch")
+				(comment
+					(number "1")
+					(value "DRAFT - simulated with generic models, not built. TBD parts still to be selected")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "3")
+			(name "/Channel B/")
+			(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			(title_block
+				(title "EDM machining channel (5 A)")
+				(company)
+				(rev "B")
+				(date "2026-12-28")
+				(source "machining_channel.kicad_sch")
+				(comment
+					(number "1")
+					(value "DRAFT - simulated with generic models, not built. TBD parts still to be selected")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "4.7uF film")
+			(footprint "Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4")
+			(fields
+				(field
+					(name "Part") "WIMA MKS4D044705G00KSSD")
+				(field
+					(name "Footprint") "Capacitor_THT:C_Rect_L26.5mm_W10.5mm_P22.50mm_MKS4")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "WIMA MKS4D044705G00KSSD")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6aeb6a26-3ad9-5dbe-8794-4cb92e17c184")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "470uF")
+			(footprint "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Part") "Panasonic EEU-FR1J471")
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "Panasonic EEU-FR1J471")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "20f7853b-0a64-5b78-a7ba-a9c3eeb9a313")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "470uF")
+			(footprint "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Part") "Panasonic EEU-FR1J471")
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "Panasonic EEU-FR1J471")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "62401ad6-72e6-5009-b50e-6d492e8e7337")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "470uF")
+			(footprint "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Part") "Panasonic EEU-FR1J471")
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "Panasonic EEU-FR1J471")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e752674d-9532-5d96-9011-fca9817640f1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "Charged")
+			(footprint "LED_THT:LED_D3.0mm")
+			(fields
+				(field
+					(name "Part") "3 mm LED, any make")
+				(field
+					(name "Footprint") "LED_THT:LED_D3.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Part")
+				(value "3 mm LED, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6e5e256a-7114-57f4-9d47-76f36c6a2147")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "STPS20200CT")
+			(footprint "Package_TO_SOT_THT:TO-220-3_Vertical")
+			(fields
+				(field
+					(name "Part") "STPS20200CT or MBR20200CT")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-220-3_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Dual_CommonCathode_AKA_Parallel")
+				(description "Dual diode, common cathode on pin 1")
+			)
+			(property
+				(name "Part")
+				(value "STPS20200CT or MBR20200CT")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4bc80a75-83ab-5798-910e-d24bce3964c0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D6")
+			(value "STPS20200CT")
+			(footprint "Package_TO_SOT_THT:TO-220-3_Vertical")
+			(fields
+				(field
+					(name "Part") "STPS20200CT or MBR20200CT")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-220-3_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Dual_CommonCathode_AKA_Parallel")
+				(description "Dual diode, common cathode on pin 1")
+			)
+			(property
+				(name "Part")
+				(value "STPS20200CT or MBR20200CT")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4e9e6571-4741-5f71-9158-221aa313a0b8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "10A DC")
+			(footprint "Fuse:Fuseholder_Blade_Mini_Keystone_3568")
+			(fields
+				(field
+					(name "Part") "Littelfuse 0997010.WXN in Keystone 3568")
+				(field
+					(name "Footprint") "Fuse:Fuseholder_Blade_Mini_Keystone_3568")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "Fuse")
+				(description "Fuse")
+			)
+			(property
+				(name "Part")
+				(value "Littelfuse 0997010.WXN in Keystone 3568")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "fuse")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*Fuse*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cd7fca1e-5d47-5c6f-979e-3edf966f97e5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "H1")
+			(value "M3")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(fields
+				(field
+					(name "Part") "M3 hole")
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Part")
+				(value "M3 hole")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "aa4e031d-6ba5-5205-9b84-712bbb147bcf")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "M3")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(fields
+				(field
+					(name "Part") "M3 hole")
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Part")
+				(value "M3 hole")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e5099331-6ed2-5d8d-aaef-eb66ef64b174")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H3")
+			(value "M3")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(fields
+				(field
+					(name "Part") "M3 hole")
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Part")
+				(value "M3 hole")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4d5e9da6-5367-52ed-96d3-8bb79a5fe900")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H4")
+			(value "M3")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(fields
+				(field
+					(name "Part") "M3 hole")
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Part")
+				(value "M3 hole")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "244d3966-b195-5d47-9be3-4b0b7cc34bb3")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "10-way ribbon")
+			(footprint "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Part") "2x5 2.54mm boxed IDC header")
+				(field
+					(name "Footprint") "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_02x05_Odd_Even")
+				(description "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Part")
+				(value "2x5 2.54mm boxed IDC header")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_2x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7b3c50fb-0c00-5662-bdfc-cf8907b6ec0c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "+33V / 0V / ELECTRODE")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Part") "Phoenix 1715734 or any 3-way 5.08mm")
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "Screw_Terminal_01x03")
+				(description "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Part")
+				(value "Phoenix 1715734 or any 3-way 5.08mm")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "screw terminal")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TerminalBlock*:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f35dff08-a8d2-5c99-a689-aa587a9e403e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "4k7 1W")
+			(footprint "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal")
+			(fields
+				(field
+					(name "Part") "1W 5% axial")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "1W 5% axial")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2f2fe42d-c3eb-568e-92a2-b7eb9f07dd60")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c455a14e-8359-5dae-ae4e-59b53ba6524b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "dbfc8e69-9ea5-507f-9c2e-27f8dbc28fe8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "addon_2ch")
+			)
+			(property
+				(name "Sheetfile")
+				(value "addon_2ch.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3e0a64e5-f88a-5754-a9c5-17f281ad64fa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C101")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "10uF 25V X7R 1206, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "10uF 25V X7R 1206, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "43dc70f6-d5c2-5272-8049-94feef9adf16")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C102")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "10uF 25V X7R 1206, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "10uF 25V X7R 1206, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "4324aeea-bc87-5d18-967c-d3bdda1d8ac3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C103")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "11a3eec4-aa34-5c9e-9858-c56c45ec13e6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C104")
+			(value "1uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "1uF 25V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "1uF 25V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "7cfeaf4c-4be8-5d76-a2e8-e452e71eba40")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C105")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "19f16cd4-822b-5a10-98d9-348928bae99b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C106")
+			(value "1uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "1uF 25V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "1uF 25V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "9c97c9b9-653a-5f2d-b26d-e3a768b2e6bc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C107")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "ef4fc569-57bc-568d-aca8-52aafce9d58e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C108")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "aeb3c9a8-882d-5bad-afb1-57c39edd21fb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C109")
+			(value "1uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "1uF 25V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "1uF 25V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "546339b8-a501-5425-8b12-9cc8b778c702")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C110")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "95f13aef-53bc-54ef-9379-1d5946220c63")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C111")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "f62e268b-8767-5b78-96f6-5660c3f67af9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C112")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "d6a36d35-e3f6-5e46-87da-d32d3ff58da7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D103")
+			(value "1.5KE160A")
+			(footprint "Diode_THT:D_DO-201AE_P15.24mm_Horizontal")
+			(fields
+				(field
+					(name "Part") "1.5KE160A (Littelfuse or other)")
+				(field
+					(name "Footprint") "Diode_THT:D_DO-201AE_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Diode")
+				(part "1.5KExxA")
+				(description "1500W unidirectional TVS diode, DO-201AE")
+			)
+			(property
+				(name "Part")
+				(value "1.5KE160A (Littelfuse or other)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "transient voltage suppressor TRANSZORB®")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "D?DO?201AE*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "3159e40e-59fa-560c-9cc9-13d1e402c287")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D104")
+			(value "15V")
+			(footprint "Diode_SMD:D_SOD-123")
+			(fields
+				(field
+					(name "Part") "BZT52C15")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Zener")
+				(description "Zener diode")
+			)
+			(property
+				(name "Part")
+				(value "BZT52C15")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "1fa92ed9-8728-51d7-adf7-6d3a37aa0068")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D105")
+			(value "9.1V")
+			(footprint "Diode_SMD:D_SOD-123")
+			(fields
+				(field
+					(name "Part") "BZT52C9V1")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Zener")
+				(description "Zener diode")
+			)
+			(property
+				(name "Part")
+				(value "BZT52C9V1")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "a97c2f6b-e3d8-5c6b-a036-c10b2dd9a889")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q102")
+			(value "IXTP30N25L2")
+			(footprint "Package_TO_SOT_THT:TO-220-3_Vertical")
+			(fields
+				(field
+					(name "Part") "IXTP30N25L2")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-220-3_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_FET")
+				(part "Q_NMOS_GDS")
+				(description "N-MOSFET transistor, gate/drain/source")
+			)
+			(property
+				(name "Part")
+				(value "IXTP30N25L2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "transistor NMOS N-MOS N-MOSFET")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "bd8965f1-2fd2-5ecf-830b-cfb4066b232a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q104")
+			(value "MMBT3904")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(fields
+				(field
+					(name "Part") "MMBT3904")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "MMBT3904")
+				(description "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23")
+			)
+			(property
+				(name "Part")
+				(value "MMBT3904")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "NPN Transistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "26369376-a256-5229-bac2-bd6e47fb4cb7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R102")
+			(value "0R1 5W")
+			(footprint "Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P30.48mm")
+			(fields
+				(field
+					(name "Part") "Ohmite 15FR100E")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P30.48mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "Ohmite 15FR100E")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "6249f60d-d3d5-5d44-9785-413264b89bf5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R105")
+			(value "4R7")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "b0c92f24-682a-5772-a42c-5a25ff27de34")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R106")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "f6287a3f-b26f-55e2-89df-591102054614")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R107")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "8972da9e-d35b-5cee-a96f-58679cd4f9b1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R109")
+			(value "2k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "b08ead90-f9b0-55d6-bbdf-931434d9e1b2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R110")
+			(value "300R")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "2e08c0a9-f998-5801-8cf3-49a15ea88ddd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R112")
+			(value "10R")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "8ae26554-d88d-5f35-afc8-a7cc797953cb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R113")
+			(value "47R")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "83950223-88a2-5524-84e9-62b71ac8875b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R114")
+			(value "1k2")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "96ac7f5c-8e92-55c2-8e40-e02311715d25")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R115")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "9c1f0d68-06fd-501b-b210-148abe1c65f8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R116")
+			(value "150k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "ca349bfa-9c8f-5727-9deb-fa64632d3015")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R117")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "c8c6ad00-5d62-5980-aecc-deec1fcbc62b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U102")
+			(value "OPA197")
+			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+			(fields
+				(field
+					(name "Part") "OPA197IDR")
+				(field
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Amplifier_Operational")
+				(part "OPA197xD")
+				(description "Single 36V, Precision, Rail-to-Rail Input/Output, Low Offset Voltage, Operational Amplifier, SOIC-8")
+			)
+			(property
+				(name "Part")
+				(value "OPA197IDR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "single opamp rtor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOIC*3.9x4.9mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "f9d3a6d0-9b0e-59a6-9a55-fca1d05d22c6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U103")
+			(value "B1212S-1WR3")
+			(footprint "Converter_DCDC:Converter_DCDC_Murata_MEE1SxxxxSC_THT")
+			(fields
+				(field
+					(name "Part") "B1212S-1WR3 or Murata MEE1S1212SC")
+				(field
+					(name "Footprint") "Converter_DCDC:Converter_DCDC_Murata_MEE1SxxxxSC_THT")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "EDM")
+				(part "DCDC_ISO")
+				(description "Generic isolated DC-DC converter, high CMTI. Part to be selected")
+			)
+			(property
+				(name "Part")
+				(value "B1212S-1WR3 or Murata MEE1S1212SC")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "29761586-8c38-5ffe-8708-1d46b00d005d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U104")
+			(value "ISO6741")
+			(footprint "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm")
+			(fields
+				(field
+					(name "Part") "ISO6741DWR (not ISO6741F)")
+				(field
+					(name "Footprint") "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Isolator")
+				(part "ISO6741")
+				(description "General-purpose, quad-channel, 3/1 digital isolator")
+			)
+			(property
+				(name "Part")
+				(value "ISO6741DWR (not ISO6741F)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "4 channel digital isolator")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOIC*7.5x10.3mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "6b366660-be8d-5e03-b879-cb89c6681c77")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U105")
+			(value "L78L05")
+			(footprint "Package_TO_SOT_SMD:SOT-89-3")
+			(fields
+				(field
+					(name "Part") "L78L05ABUTR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-89-3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Regulator_Linear")
+				(part "L78L05_SOT89")
+				(description "Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89")
+			)
+			(property
+				(name "Part")
+				(value "L78L05ABUTR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Voltage Regulator 100mA Positive")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?89*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "cd0ba187-2a84-513f-9ab8-a081ac230d7b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U106")
+			(value "TS5A3159")
+			(footprint "Package_TO_SOT_SMD:SOT-23-6")
+			(fields
+				(field
+					(name "Part") "TS5A3159DBVR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Analog_Switch")
+				(part "TS5A3159DBV")
+				(description "Single SPDT Analog Switch, 1.65-V to 5.5-V Single-Supply Operation, 1Ohm Ron, SOT-23-6")
+			)
+			(property
+				(name "Part")
+				(value "TS5A3159DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Analog Switch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "ecab7e32-a735-5a70-acf6-0e4ebde6b729" "d7450330-ffcb-557e-b43c-d79ea114210c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+				(unit
+					(name "B")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U107")
+			(value "TMUX6219")
+			(footprint "Package_SO:VSSOP-8_3x3mm_P0.65mm")
+			(fields
+				(field
+					(name "Part") "TMUX6219DGKR")
+				(field
+					(name "Footprint") "Package_SO:VSSOP-8_3x3mm_P0.65mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "EDM")
+				(part "TMUX6219DGK")
+				(description "36 V 2:1 analog switch, 4.6 ohm typ at 12 V, VSSOP-8. SEL low = S1, SEL high = S2, EN low = all off")
+			)
+			(property
+				(name "Part")
+				(value "TMUX6219DGKR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "687ca767-c1d0-5938-8d63-62ef6b3eebff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U108")
+			(value "74LVC1G32")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(fields
+				(field
+					(name "Part") "SN74LVC1G32DBVR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "74xGxx")
+				(part "74LVC1G32")
+				(description "Single OR Gate, Low-Voltage CMOS")
+			)
+			(property
+				(name "Part")
+				(value "SN74LVC1G32DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Single Gate OR LVC CMOS")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT* SG-*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "092a2882-0781-5e11-a0dd-aef9b967365a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U109")
+			(value "TLV7031")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(fields
+				(field
+					(name "Part") "TLV7031DBVR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Comparator")
+				(part "TLV7031DBV")
+				(description "Single, 1.6V-6.5V, 315nA Quiescent, Push-Pull Output, Comparator, SOT-23-5/SC-70")
+			)
+			(property
+				(name "Part")
+				(value "TLV7031DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cmp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/Channel A/")
+				(tstamps "/32343efa-8058-5be6-aa56-7f7848b29e27/")
+			)
+			(tstamps "1200fbb2-1fad-5cea-bd38-9d4d8bcfe7e0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C201")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "10uF 25V X7R 1206, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "10uF 25V X7R 1206, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "43dc70f6-d5c2-5272-8049-94feef9adf16")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C202")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "10uF 25V X7R 1206, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "10uF 25V X7R 1206, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "4324aeea-bc87-5d18-967c-d3bdda1d8ac3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C203")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "11a3eec4-aa34-5c9e-9858-c56c45ec13e6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C204")
+			(value "1uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "1uF 25V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "1uF 25V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "7cfeaf4c-4be8-5d76-a2e8-e452e71eba40")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C205")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "19f16cd4-822b-5a10-98d9-348928bae99b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C206")
+			(value "1uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "1uF 25V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "1uF 25V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "9c97c9b9-653a-5f2d-b26d-e3a768b2e6bc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C207")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "ef4fc569-57bc-568d-aca8-52aafce9d58e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C208")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "aeb3c9a8-882d-5bad-afb1-57c39edd21fb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C209")
+			(value "1uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "1uF 25V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "1uF 25V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "546339b8-a501-5425-8b12-9cc8b778c702")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C210")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "95f13aef-53bc-54ef-9379-1d5946220c63")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C211")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "f62e268b-8767-5b78-96f6-5660c3f67af9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C212")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "100nF 50V X7R 0805, any make")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Part")
+				(value "100nF 50V X7R 0805, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "d6a36d35-e3f6-5e46-87da-d32d3ff58da7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D203")
+			(value "1.5KE160A")
+			(footprint "Diode_THT:D_DO-201AE_P15.24mm_Horizontal")
+			(fields
+				(field
+					(name "Part") "1.5KE160A (Littelfuse or other)")
+				(field
+					(name "Footprint") "Diode_THT:D_DO-201AE_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Diode")
+				(part "1.5KExxA")
+				(description "1500W unidirectional TVS diode, DO-201AE")
+			)
+			(property
+				(name "Part")
+				(value "1.5KE160A (Littelfuse or other)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "transient voltage suppressor TRANSZORB®")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "D?DO?201AE*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "3159e40e-59fa-560c-9cc9-13d1e402c287")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D204")
+			(value "15V")
+			(footprint "Diode_SMD:D_SOD-123")
+			(fields
+				(field
+					(name "Part") "BZT52C15")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Zener")
+				(description "Zener diode")
+			)
+			(property
+				(name "Part")
+				(value "BZT52C15")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "1fa92ed9-8728-51d7-adf7-6d3a37aa0068")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D205")
+			(value "9.1V")
+			(footprint "Diode_SMD:D_SOD-123")
+			(fields
+				(field
+					(name "Part") "BZT52C9V1")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Zener")
+				(description "Zener diode")
+			)
+			(property
+				(name "Part")
+				(value "BZT52C9V1")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "a97c2f6b-e3d8-5c6b-a036-c10b2dd9a889")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q202")
+			(value "IXTP30N25L2")
+			(footprint "Package_TO_SOT_THT:TO-220-3_Vertical")
+			(fields
+				(field
+					(name "Part") "IXTP30N25L2")
+				(field
+					(name "Footprint") "Package_TO_SOT_THT:TO-220-3_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_FET")
+				(part "Q_NMOS_GDS")
+				(description "N-MOSFET transistor, gate/drain/source")
+			)
+			(property
+				(name "Part")
+				(value "IXTP30N25L2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "transistor NMOS N-MOS N-MOSFET")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "bd8965f1-2fd2-5ecf-830b-cfb4066b232a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q204")
+			(value "MMBT3904")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(fields
+				(field
+					(name "Part") "MMBT3904")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "MMBT3904")
+				(description "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23")
+			)
+			(property
+				(name "Part")
+				(value "MMBT3904")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "NPN Transistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "26369376-a256-5229-bac2-bd6e47fb4cb7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R202")
+			(value "0R1 5W")
+			(footprint "Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P30.48mm")
+			(fields
+				(field
+					(name "Part") "Ohmite 15FR100E")
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P30.48mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "Ohmite 15FR100E")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "6249f60d-d3d5-5d44-9785-413264b89bf5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R205")
+			(value "4R7")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "b0c92f24-682a-5772-a42c-5a25ff27de34")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R206")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "f6287a3f-b26f-55e2-89df-591102054614")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R207")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "8972da9e-d35b-5cee-a96f-58679cd4f9b1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R209")
+			(value "2k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "b08ead90-f9b0-55d6-bbdf-931434d9e1b2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R210")
+			(value "300R")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "2e08c0a9-f998-5801-8cf3-49a15ea88ddd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R212")
+			(value "10R")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "8ae26554-d88d-5f35-afc8-a7cc797953cb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R213")
+			(value "47R")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "83950223-88a2-5524-84e9-62b71ac8875b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R214")
+			(value "1k2")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "96ac7f5c-8e92-55c2-8e40-e02311715d25")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R215")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "9c1f0d68-06fd-501b-b210-148abe1c65f8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R216")
+			(value "150k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "ca349bfa-9c8f-5727-9deb-fa64632d3015")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R217")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+			(fields
+				(field
+					(name "Part") "0805 1% 0.125W, any make")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Part")
+				(value "0805 1% 0.125W, any make")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "c8c6ad00-5d62-5980-aecc-deec1fcbc62b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U202")
+			(value "OPA197")
+			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+			(fields
+				(field
+					(name "Part") "OPA197IDR")
+				(field
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Amplifier_Operational")
+				(part "OPA197xD")
+				(description "Single 36V, Precision, Rail-to-Rail Input/Output, Low Offset Voltage, Operational Amplifier, SOIC-8")
+			)
+			(property
+				(name "Part")
+				(value "OPA197IDR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "single opamp rtor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOIC*3.9x4.9mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "f9d3a6d0-9b0e-59a6-9a55-fca1d05d22c6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U203")
+			(value "B1212S-1WR3")
+			(footprint "Converter_DCDC:Converter_DCDC_Murata_MEE1SxxxxSC_THT")
+			(fields
+				(field
+					(name "Part") "B1212S-1WR3 or Murata MEE1S1212SC")
+				(field
+					(name "Footprint") "Converter_DCDC:Converter_DCDC_Murata_MEE1SxxxxSC_THT")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "EDM")
+				(part "DCDC_ISO")
+				(description "Generic isolated DC-DC converter, high CMTI. Part to be selected")
+			)
+			(property
+				(name "Part")
+				(value "B1212S-1WR3 or Murata MEE1S1212SC")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "29761586-8c38-5ffe-8708-1d46b00d005d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U204")
+			(value "ISO6741")
+			(footprint "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm")
+			(fields
+				(field
+					(name "Part") "ISO6741DWR (not ISO6741F)")
+				(field
+					(name "Footprint") "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Isolator")
+				(part "ISO6741")
+				(description "General-purpose, quad-channel, 3/1 digital isolator")
+			)
+			(property
+				(name "Part")
+				(value "ISO6741DWR (not ISO6741F)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "4 channel digital isolator")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOIC*7.5x10.3mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "6b366660-be8d-5e03-b879-cb89c6681c77")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U205")
+			(value "L78L05")
+			(footprint "Package_TO_SOT_SMD:SOT-89-3")
+			(fields
+				(field
+					(name "Part") "L78L05ABUTR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-89-3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Regulator_Linear")
+				(part "L78L05_SOT89")
+				(description "Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89")
+			)
+			(property
+				(name "Part")
+				(value "L78L05ABUTR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Voltage Regulator 100mA Positive")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?89*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "cd0ba187-2a84-513f-9ab8-a081ac230d7b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U206")
+			(value "TS5A3159")
+			(footprint "Package_TO_SOT_SMD:SOT-23-6")
+			(fields
+				(field
+					(name "Part") "TS5A3159DBVR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Analog_Switch")
+				(part "TS5A3159DBV")
+				(description "Single SPDT Analog Switch, 1.65-V to 5.5-V Single-Supply Operation, 1Ohm Ron, SOT-23-6")
+			)
+			(property
+				(name "Part")
+				(value "TS5A3159DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Analog Switch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "ecab7e32-a735-5a70-acf6-0e4ebde6b729" "d7450330-ffcb-557e-b43c-d79ea114210c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+				(unit
+					(name "B")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U207")
+			(value "TMUX6219")
+			(footprint "Package_SO:VSSOP-8_3x3mm_P0.65mm")
+			(fields
+				(field
+					(name "Part") "TMUX6219DGKR")
+				(field
+					(name "Footprint") "Package_SO:VSSOP-8_3x3mm_P0.65mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "EDM")
+				(part "TMUX6219DGK")
+				(description "36 V 2:1 analog switch, 4.6 ohm typ at 12 V, VSSOP-8. SEL low = S1, SEL high = S2, EN low = all off")
+			)
+			(property
+				(name "Part")
+				(value "TMUX6219DGKR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "687ca767-c1d0-5938-8d63-62ef6b3eebff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U208")
+			(value "74LVC1G32")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(fields
+				(field
+					(name "Part") "SN74LVC1G32DBVR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "74xGxx")
+				(part "74LVC1G32")
+				(description "Single OR Gate, Low-Voltage CMOS")
+			)
+			(property
+				(name "Part")
+				(value "SN74LVC1G32DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Single Gate OR LVC CMOS")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT* SG-*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "092a2882-0781-5e11-a0dd-aef9b967365a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U209")
+			(value "TLV7031")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(fields
+				(field
+					(name "Part") "TLV7031DBVR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Comparator")
+				(part "TLV7031DBV")
+				(description "Single, 1.6V-6.5V, 315nA Quiescent, Push-Pull Output, Comparator, SOT-23-5/SC-70")
+			)
+			(property
+				(name "Part")
+				(value "TLV7031DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "Channel B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "machining_channel.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cmp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/Channel B/")
+				(tstamps "/71c909e2-f885-529f-83a2-2d42a513dc1d/")
+			)
+			(tstamps "1200fbb2-1fad-5cea-bd38-9d4d8bcfe7e0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "74xGxx")
+			(part "74LVC1G32")
+			(description "Single OR Gate, Low-Voltage CMOS")
+			(docs "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf")
+			(footprints
+				(fp "SOT*")
+				(fp "SG-*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC1G32")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf")
+				(field
+					(name "Description") "Single OR Gate, Low-Voltage CMOS")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Amplifier_Operational")
+			(part "OPA197xD")
+			(description "Single 36V, Precision, Rail-to-Rail Input/Output, Low Offset Voltage, Operational Amplifier, SOIC-8")
+			(docs "http://www.ti.com/lit/ds/symlink/opa197.pdf")
+			(footprints
+				(fp "SOIC*3.9x4.9mm*P1.27mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "OPA197xD")
+				(field
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/opa197.pdf")
+				(field
+					(name "Description") "Single 36V, Precision, Rail-to-Rail Input/Output, Low Offset Voltage, Operational Amplifier, SOIC-8")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "2")
+					(name "-")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "+")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "V-")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "6")
+					(name "")
+					(type "output")
+				)
+				(pin
+					(num "7")
+					(name "V+")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "NC")
+					(type "no_connect")
+				)
+			)
+		)
+		(libpart
+			(lib "Analog_Switch")
+			(part "TS5A3159DBV")
+			(description "Single SPDT Analog Switch, 1.65-V to 5.5-V Single-Supply Operation, 1Ohm Ron, SOT-23-6")
+			(docs "http://www.ti.com/lit/ds/symlink/ts5a3159.pdf")
+			(footprints
+				(fp "SOT?23*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TS5A3159DBV")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/ts5a3159.pdf")
+				(field
+					(name "Description") "Single SPDT Analog Switch, 1.65-V to 5.5-V Single-Supply Operation, 1Ohm Ron, SOT-23-6")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "V+")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "Comparator")
+			(part "TLV7031DBV")
+			(description "Single, 1.6V-6.5V, 315nA Quiescent, Push-Pull Output, Comparator, SOT-23-5/SC-70")
+			(docs "https://www.ti.com/lit/ds/symlink/tlv7031.pdf")
+			(footprints
+				(fp "SOT?23*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TLV7031DBV")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tlv7031.pdf")
+				(field
+					(name "Description") "Single, 1.6V-6.5V, 315nA Quiescent, Push-Pull Output, Comparator, SOT-23-5/SC-70")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "output")
+				)
+				(pin
+					(num "2")
+					(name "V-")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "+")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "-")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "V+")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "Screw_Terminal_01x03")
+			(description "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "TerminalBlock*:*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Screw_Terminal_01x03")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_02x05_Odd_Even")
+			(description "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_2x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_02x05_Odd_Even")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "Pin_8")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "Pin_9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "Pin_10")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C_Polarized")
+			(description "Polarized capacitor")
+			(footprints
+				(fp "CP_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Polarized")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D_Dual_CommonCathode_AKA_Parallel")
+			(description "Dual diode, common cathode on pin 1")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Dual_CommonCathode_AKA_Parallel")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Dual diode, common cathode on pin 1")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D_Zener")
+			(description "Zener diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Zener")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Zener diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Fuse")
+			(description "Fuse")
+			(footprints
+				(fp "*Fuse*")
+			)
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "Fuse")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Fuse")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Diode")
+			(part "1.5KExxA")
+			(description "1500W unidirectional TVS diode, DO-201AE")
+			(docs "https://www.vishay.com/docs/88301/15ke.pdf")
+			(footprints
+				(fp "D?DO?201AE*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "1.5KExxA")
+				(field
+					(name "Footprint") "Diode_THT:D_DO-201AE_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/88301/15ke.pdf")
+				(field
+					(name "Description") "1500W unidirectional TVS diode, DO-201AE")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "EDM")
+			(part "DCDC_ISO")
+			(description "Generic isolated DC-DC converter, high CMTI. Part to be selected")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "DCDC_ISO")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic isolated DC-DC converter, high CMTI. Part to be selected")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "-VO")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "+VO")
+					(type "power_out")
+				)
+			)
+		)
+		(libpart
+			(lib "EDM")
+			(part "TMUX6219DGK")
+			(description "36 V 2:1 analog switch, 4.6 ohm typ at 12 V, VSSOP-8. SEL low = S1, SEL high = S2, EN low = all off")
+			(docs "https://www.ti.com/lit/ds/symlink/tmux6219.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TMUX6219DGK")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tmux6219.pdf")
+				(field
+					(name "Description") "36 V 2:1 analog switch, 4.6 ohm typ at 12 V, VSSOP-8. SEL low = S1, SEL high = S2, EN low = all off")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "D")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "S1")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "SEL")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "S2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Isolator")
+			(part "ISO6741")
+			(description "General-purpose, quad-channel, 3/1 digital isolator")
+			(docs "https://www.ti.com/lit/ds/symlink/iso6741.pdf")
+			(footprints
+				(fp "SOIC*7.5x10.3mm*P1.27mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ISO6741")
+				(field
+					(name "Footprint") "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/iso6741.pdf")
+				(field
+					(name "Description") "General-purpose, quad-channel, 3/1 digital isolator")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "V_{CC1}")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND1")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "INA")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "INB")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "INC")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "OUTD")
+					(type "output")
+				)
+				(pin
+					(num "7")
+					(name "EN1")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "GND1")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "GND2")
+					(type "power_in")
+				)
+				(pin
+					(num "10")
+					(name "EN2")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "IND")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "OUTC")
+					(type "output")
+				)
+				(pin
+					(num "13")
+					(name "OUTB")
+					(type "output")
+				)
+				(pin
+					(num "14")
+					(name "OUTA")
+					(type "output")
+				)
+				(pin
+					(num "15")
+					(name "GND2")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "V_{CC2}")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Mechanical")
+			(part "MountingHole")
+			(description "Mounting Hole without connection")
+			(footprints
+				(fp "MountingHole*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+		)
+		(libpart
+			(lib "Regulator_Linear")
+			(part "L78L05_SOT89")
+			(description "Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89")
+			(docs "http://www.st.com/content/ccc/resource/technical/document/datasheet/15/55/e5/aa/23/5b/43/fd/CD00000446.pdf/files/CD00000446.pdf/jcr:content/translations/en.CD00000446.pdf")
+			(footprints
+				(fp "SOT?89*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "L78L05_SOT89")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-89-3")
+				(field
+					(name "Datasheet") "http://www.st.com/content/ccc/resource/technical/document/datasheet/15/55/e5/aa/23/5b/43/fd/CD00000446.pdf/files/CD00000446.pdf/jcr:content/translations/en.CD00000446.pdf")
+				(field
+					(name "Description") "Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OUT")
+					(type "power_out")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "IN")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Transistor_BJT")
+			(part "MMBT3904")
+			(description "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23")
+			(docs "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf")
+			(footprints
+				(fp "SOT?23*")
+			)
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "MMBT3904")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf")
+				(field
+					(name "Description") "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23")
+				(field
+					(name "Sim.Device") "NPN")
+				(field
+					(name "Sim.Pins") "1=B 2=E 3=C")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "B")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "E")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "C")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Transistor_FET")
+			(part "Q_NMOS_GDS")
+			(description "N-MOSFET transistor, gate/drain/source")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "Q_NMOS_GDS")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "N-MOSFET transistor, gate/drain/source")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "D")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "S")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "74xGxx")
+			(uri "${KICAD10_SYMBOL_DIR}/74xGxx.kicad_sym")
+		)
+		(library
+			(logical "Amplifier_Operational")
+			(uri "${KICAD10_SYMBOL_DIR}/Amplifier_Operational.kicad_sym")
+		)
+		(library
+			(logical "Analog_Switch")
+			(uri "${KICAD10_SYMBOL_DIR}/Analog_Switch.kicad_sym")
+		)
+		(library
+			(logical "Comparator")
+			(uri "${KICAD10_SYMBOL_DIR}/Comparator.kicad_sym")
+		)
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Diode")
+			(uri "${KICAD10_SYMBOL_DIR}/Diode.kicad_sym")
+		)
+		(library
+			(logical "EDM")
+			(uri "${KIPRJMOD}/EDM.kicad_sym")
+		)
+		(library
+			(logical "Isolator")
+			(uri "${KICAD10_SYMBOL_DIR}/Isolator.kicad_sym")
+		)
+		(library
+			(logical "Mechanical")
+			(uri "${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym")
+		)
+		(library
+			(logical "Regulator_Linear")
+			(uri "${KICAD10_SYMBOL_DIR}/Regulator_Linear.kicad_sym")
+		)
+		(library
+			(logical "Transistor_BJT")
+			(uri "${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym")
+		)
+		(library
+			(logical "Transistor_FET")
+			(uri "${KICAD10_SYMBOL_DIR}/Transistor_FET.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Default")
+			(node
+				(ref "C107")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C207")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U104")
+				(pin "1")
+				(pinfunction "V_{CC1}_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U104")
+				(pin "7")
+				(pinfunction "EN1_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U204")
+				(pin "1")
+				(pinfunction "V_{CC1}_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U204")
+				(pin "7")
+				(pinfunction "EN1_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "2")
+			(name "+12V")
+			(class "Default")
+			(node
+				(ref "C101")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C201")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U103")
+				(pin "2")
+				(pinfunction "VIN_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U203")
+				(pin "2")
+				(pinfunction "VIN_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "/+33V")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "3")
+				(pinfunction "A_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/0VP")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "3")
+				(pinfunction "A_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/Channel A/+5F")
+			(class "Default")
+			(node
+				(ref "C104")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C108")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C111")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R116")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U104")
+				(pin "10")
+				(pinfunction "EN2_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U104")
+				(pin "16")
+				(pinfunction "V_{CC2}_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U105")
+				(pin "1")
+				(pinfunction "OUT_1")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U106")
+				(pin "5")
+				(pinfunction "V+_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U107")
+				(pin "5")
+				(pinfunction "EN_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U108")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U109")
+				(pin "5")
+				(pinfunction "V+_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "6")
+			(name "/Channel A/+12F")
+			(class "Default")
+			(node
+				(ref "C102")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C103")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C110")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U102")
+				(pin "7")
+				(pinfunction "V+_7")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U103")
+				(pin "4")
+				(pinfunction "+VO_4")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U105")
+				(pin "3")
+				(pinfunction "IN_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U107")
+				(pin "4")
+				(pinfunction "VDD_4")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "7")
+			(name "/Channel A/FAULT_F")
+			(class "Default")
+			(node
+				(ref "U104")
+				(pin "11")
+				(pinfunction "IND_11")
+				(pintype "input")
+			)
+			(node
+				(ref "U109")
+				(pin "1")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "8")
+			(name "/Channel A/GATE")
+			(class "Default")
+			(node
+				(ref "D104")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q102")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "Q104")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R105")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R106")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/Channel A/HOLD_ANY")
+			(class "Default")
+			(node
+				(ref "U106")
+				(pin "6")
+				(pintype "input")
+			)
+			(node
+				(ref "U108")
+				(pin "4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "10")
+			(name "/Channel A/HOLD_F")
+			(class "Default")
+			(node
+				(ref "U104")
+				(pin "12")
+				(pinfunction "OUTC_12")
+				(pintype "output")
+			)
+			(node
+				(ref "U108")
+				(pin "1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "11")
+			(name "/Channel A/IREF")
+			(class "Default")
+			(node
+				(ref "C106")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R109")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R110")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U102")
+				(pin "3")
+				(pinfunction "+_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "12")
+			(name "/Channel A/OFF_F")
+			(class "Default")
+			(node
+				(ref "U104")
+				(pin "14")
+				(pinfunction "OUTA_14")
+				(pintype "output")
+			)
+			(node
+				(ref "U107")
+				(pin "6")
+				(pinfunction "SEL_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U108")
+				(pin "2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "13")
+			(name "/Channel A/SN")
+			(class "Default")
+			(node
+				(ref "D103")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D104")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q102")
+				(pin "3")
+				(pinfunction "S_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R102")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R107")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R113")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R115")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "/Channel A/VLVL")
+			(class "Default")
+			(node
+				(ref "C109")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R112")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U107")
+				(pin "2")
+				(pinfunction "S1_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "/Channel B/+5F")
+			(class "Default")
+			(node
+				(ref "C204")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C208")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C211")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R216")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U204")
+				(pin "10")
+				(pinfunction "EN2_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U204")
+				(pin "16")
+				(pinfunction "V_{CC2}_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U205")
+				(pin "1")
+				(pinfunction "OUT_1")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U206")
+				(pin "5")
+				(pinfunction "V+_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U207")
+				(pin "5")
+				(pinfunction "EN_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U208")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U209")
+				(pin "5")
+				(pinfunction "V+_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "16")
+			(name "/Channel B/+12F")
+			(class "Default")
+			(node
+				(ref "C202")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C203")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C210")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U202")
+				(pin "7")
+				(pinfunction "V+_7")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U203")
+				(pin "4")
+				(pinfunction "+VO_4")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U205")
+				(pin "3")
+				(pinfunction "IN_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U207")
+				(pin "4")
+				(pinfunction "VDD_4")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "17")
+			(name "/Channel B/FAULT_F")
+			(class "Default")
+			(node
+				(ref "U204")
+				(pin "11")
+				(pinfunction "IND_11")
+				(pintype "input")
+			)
+			(node
+				(ref "U209")
+				(pin "1")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "18")
+			(name "/Channel B/GATE")
+			(class "Default")
+			(node
+				(ref "D204")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q202")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "Q204")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R205")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R206")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "/Channel B/HOLD_ANY")
+			(class "Default")
+			(node
+				(ref "U206")
+				(pin "6")
+				(pintype "input")
+			)
+			(node
+				(ref "U208")
+				(pin "4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "20")
+			(name "/Channel B/HOLD_F")
+			(class "Default")
+			(node
+				(ref "U204")
+				(pin "12")
+				(pinfunction "OUTC_12")
+				(pintype "output")
+			)
+			(node
+				(ref "U208")
+				(pin "1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "21")
+			(name "/Channel B/IREF")
+			(class "Default")
+			(node
+				(ref "C206")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R209")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R210")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U202")
+				(pin "3")
+				(pinfunction "+_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "22")
+			(name "/Channel B/OFF_F")
+			(class "Default")
+			(node
+				(ref "U204")
+				(pin "14")
+				(pinfunction "OUTA_14")
+				(pintype "output")
+			)
+			(node
+				(ref "U207")
+				(pin "6")
+				(pinfunction "SEL_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U208")
+				(pin "2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "23")
+			(name "/Channel B/SN")
+			(class "Default")
+			(node
+				(ref "D203")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D204")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q202")
+				(pin "3")
+				(pinfunction "S_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R202")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R207")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R213")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R215")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "/Channel B/VLVL")
+			(class "Default")
+			(node
+				(ref "C209")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R212")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U207")
+				(pin "2")
+				(pinfunction "S1_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "/ELECTRODE")
+			(class "Default")
+			(node
+				(ref "C102")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C103")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C104")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C106")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C108")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C109")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C110")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C111")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C112")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C202")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C203")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C204")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C206")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C208")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C209")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C210")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C211")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C212")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "2")
+				(pinfunction "K_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q104")
+				(pin "2")
+				(pinfunction "E_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q204")
+				(pin "2")
+				(pinfunction "E_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R102")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R106")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R110")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R114")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R117")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R202")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R206")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R210")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R214")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R217")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U102")
+				(pin "4")
+				(pinfunction "V-_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U103")
+				(pin "3")
+				(pinfunction "-VO_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U104")
+				(pin "15")
+				(pinfunction "GND2_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U104")
+				(pin "9")
+				(pinfunction "GND2_9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U105")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U106")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U107")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U107")
+				(pin "7")
+				(pinfunction "VSS_7")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U107")
+				(pin "8")
+				(pinfunction "S2_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U108")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U109")
+				(pin "2")
+				(pinfunction "V-_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U202")
+				(pin "4")
+				(pinfunction "V-_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U203")
+				(pin "3")
+				(pinfunction "-VO_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U204")
+				(pin "15")
+				(pinfunction "GND2_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U204")
+				(pin "9")
+				(pinfunction "GND2_9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U205")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U206")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U207")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U207")
+				(pin "7")
+				(pinfunction "VSS_7")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U207")
+				(pin "8")
+				(pinfunction "S2_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U208")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U209")
+				(pin "2")
+				(pinfunction "V-_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "26")
+			(name "/FAULT_A")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U104")
+				(pin "6")
+				(pinfunction "OUTD_6")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "27")
+			(name "/FAULT_B")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U204")
+				(pin "6")
+				(pinfunction "OUTD_6")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "28")
+			(name "/HOLD")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U104")
+				(pin "5")
+				(pinfunction "INC_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U204")
+				(pin "5")
+				(pinfunction "INC_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "29")
+			(name "/ISET_PWM")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U104")
+				(pin "4")
+				(pinfunction "INB_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U204")
+				(pin "4")
+				(pinfunction "INB_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "30")
+			(name "/MACH_BUS")
+			(class "Default")
+			(node
+				(ref "D103")
+				(pin "1")
+				(pinfunction "A1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "K_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D203")
+				(pin "1")
+				(pinfunction "A1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q102")
+				(pin "2")
+				(pinfunction "D_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q202")
+				(pin "2")
+				(pinfunction "D_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "/OFF_A")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U104")
+				(pin "3")
+				(pinfunction "INA_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "32")
+			(name "/OFF_B")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U204")
+				(pin "3")
+				(pinfunction "INA_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "33")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C101")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C107")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C201")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C207")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U103")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U104")
+				(pin "2")
+				(pinfunction "GND1_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U104")
+				(pin "8")
+				(pinfunction "GND1_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U203")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U204")
+				(pin "2")
+				(pinfunction "GND1_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U204")
+				(pin "8")
+				(pinfunction "GND1_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "Net-(D105-A)")
+			(class "Default")
+			(node
+				(ref "C105")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D105")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U102")
+				(pin "2")
+				(pinfunction "-_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U106")
+				(pin "4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "Net-(D105-K)")
+			(class "Default")
+			(node
+				(ref "C105")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D105")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R112")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U102")
+				(pin "6")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "37")
+			(name "Net-(D205-A)")
+			(class "Default")
+			(node
+				(ref "C205")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D205")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U202")
+				(pin "2")
+				(pinfunction "-_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U206")
+				(pin "4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "Net-(D205-K)")
+			(class "Default")
+			(node
+				(ref "C205")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D205")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R212")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U202")
+				(pin "6")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "39")
+			(name "Net-(J2-Pin_1)")
+			(class "Default")
+			(node
+				(ref "F1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "Net-(Q104-B)")
+			(class "Default")
+			(node
+				(ref "Q104")
+				(pin "1")
+				(pinfunction "B_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R113")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R114")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "Net-(Q204-B)")
+			(class "Default")
+			(node
+				(ref "Q204")
+				(pin "1")
+				(pinfunction "B_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R213")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R214")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "42")
+			(name "Net-(R107-Pad2)")
+			(class "Default")
+			(node
+				(ref "R107")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U106")
+				(pin "3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "43")
+			(name "Net-(R207-Pad2)")
+			(class "Default")
+			(node
+				(ref "R207")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U206")
+				(pin "3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "Net-(U104-OUTB)")
+			(class "Default")
+			(node
+				(ref "R109")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U104")
+				(pin "13")
+				(pinfunction "OUTB_13")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "45")
+			(name "Net-(U107-D)")
+			(class "Default")
+			(node
+				(ref "R105")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U107")
+				(pin "1")
+				(pinfunction "D_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "46")
+			(name "Net-(U109-+)")
+			(class "Default")
+			(node
+				(ref "C112")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R115")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U109")
+				(pin "3")
+				(pinfunction "+_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "47")
+			(name "Net-(U109--)")
+			(class "Default")
+			(node
+				(ref "R116")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R117")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U109")
+				(pin "4")
+				(pinfunction "-_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "48")
+			(name "Net-(U204-OUTB)")
+			(class "Default")
+			(node
+				(ref "R209")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U204")
+				(pin "13")
+				(pinfunction "OUTB_13")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "49")
+			(name "Net-(U207-D)")
+			(class "Default")
+			(node
+				(ref "R205")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U207")
+				(pin "1")
+				(pinfunction "D_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "Net-(U209-+)")
+			(class "Default")
+			(node
+				(ref "C212")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R215")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U209")
+				(pin "3")
+				(pinfunction "+_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "51")
+			(name "Net-(U209--)")
+			(class "Default")
+			(node
+				(ref "R216")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R217")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U209")
+				(pin "4")
+				(pinfunction "-_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "52")
+			(name "unconnected-(U102-NC-Pad1)")
+			(class "Default")
+			(node
+				(ref "U102")
+				(pin "1")
+				(pinfunction "NC_1")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "53")
+			(name "unconnected-(U102-NC-Pad5)")
+			(class "Default")
+			(node
+				(ref "U102")
+				(pin "5")
+				(pinfunction "NC_5")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(U102-NC-Pad8)")
+			(class "Default")
+			(node
+				(ref "U102")
+				(pin "8")
+				(pinfunction "NC_8")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(U106-Pad1)")
+			(class "Default")
+			(node
+				(ref "U106")
+				(pin "1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(U202-NC-Pad1)")
+			(class "Default")
+			(node
+				(ref "U202")
+				(pin "1")
+				(pinfunction "NC_1")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(U202-NC-Pad5)")
+			(class "Default")
+			(node
+				(ref "U202")
+				(pin "5")
+				(pinfunction "NC_5")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(U202-NC-Pad8)")
+			(class "Default")
+			(node
+				(ref "U202")
+				(pin "8")
+				(pinfunction "NC_8")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(U206-Pad1)")
+			(class "Default")
+			(node
+				(ref "U206")
+				(pin "1")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)

@@ -1,0 +1,119 @@
+diff --git a/ArduinoEDM.ino b/ArduinoEDM.ino
+index 9b39a04..fd0785f 100644
+--- a/ArduinoEDM.ino
++++ b/ArduinoEDM.ino
+@@ -1,6 +1,7 @@
+ #include <EEPROM.h>
+ #include "7semi_HX711.h"
+ #include "edm_shared.h"
++#include "psu_link.h"
+ 
+ // --- USER CONFIGURATION ---
+ extern const bool STEP_DIR_SWAP = true;
+@@ -185,6 +186,7 @@ long softLimitMaxTicks() {
+ }
+ 
+ void setup() {
++  psuSetup();  // sparks off before anything else
+   Serial.begin(115200);
+ 
+   pinMode(STEP_PIN, OUTPUT);
+@@ -256,10 +258,14 @@ void loop() {
+     }
+   }
+ 
++  psuService();
++
+   if (systemFault || !isEnabled) {
+     stopPulses();
+   } else {
+-    if (edmSimEnabled) {
++    if (psuCutting()) {
++      psuApplyServo();
++    } else if (edmSimEnabled) {
+       applyEdmGapControl();
+     }
+     applySoftLimits();
+diff --git a/panel_protocol.cpp b/panel_protocol.cpp
+index 7e268fc..5f8bea3 100644
+--- a/panel_protocol.cpp
++++ b/panel_protocol.cpp
+@@ -1,4 +1,5 @@
+ #include "edm_shared.h"
++#include "psu_link.h"
+ 
+ bool tryHandleStructuredPanelCommand(char firstChar) {
+   if (firstChar != 'C') return false;
+@@ -9,11 +10,13 @@ bool tryHandleStructuredPanelCommand(char firstChar) {
+   Serial.read();  // M
+   if (Serial.peek() != 'D') {
+     sendPanelErrCmd("0", "?", "BAD_FORMAT", "expected CMD prefix");
++    Serial.readStringUntil('\n');  // drop the rest of this line only
+     return true;
+   }
+   Serial.read();  // D
+   if (Serial.peek() != ',') {
+     sendPanelErrCmd("0", "?", "BAD_FORMAT", "expected comma after CMD");
++    Serial.readStringUntil('\n');  // drop the rest of this line only
+     return true;
+   }
+   Serial.read();  // ,
+@@ -57,6 +60,10 @@ bool tryHandleStructuredPanelCommand(char firstChar) {
+     return true;
+   }
+ 
++  const char *psuArgs[MAX_FIELDS];
++  for (uint8_t i = 2; i < fieldCount; i++) psuArgs[i - 2] = fields[i].c_str();
++  if (psuHandlePanelOp(cmdId.c_str(), op.c_str(), psuArgs, fieldCount - 2)) return true;
++
+   if (op == "STOP") {
+     isEnabled = false;
+     stopPulses();
+@@ -508,6 +515,7 @@ bool tryHandlePanelHeartbeat(char firstChar) {
+   Serial.read();  // B
+   if (Serial.peek() != ',') {
+     sendPanelErrCmd("0", "HB", "BAD_FORMAT", "expected comma after HB");
++    Serial.readStringUntil('\n');  // drop the rest of this line only
+     return true;
+   }
+   Serial.read();  // ,
+diff --git a/serial_cli.cpp b/serial_cli.cpp
+index 3fb9576..ec6551c 100644
+--- a/serial_cli.cpp
++++ b/serial_cli.cpp
+@@ -1,19 +1,15 @@
+ #include "edm_shared.h"
++#include "psu_link.h"
+ 
+ void processSerialCommand() {
+   char cmd = Serial.read();
+ 
++  // The handlers read exactly one line. Keep what follows: it may be a STOP right behind a heartbeat.
+   if (tryHandlePanelHeartbeat(cmd)) {
+-    while (Serial.available() > 0) {
+-      Serial.read();
+-    }
+     return;
+   }
+ 
+   if (tryHandleStructuredPanelCommand(cmd)) {
+-    while (Serial.available() > 0) {
+-      Serial.read();
+-    }
+     return;
+   }
+ 
+@@ -34,6 +30,13 @@ void processSerialCommand() {
+     return;
+   }
+ 
++  if (psuBlocksLetter(cmd)) {
++    Serial.println("!! Command ignored: cutting. Send 's' to stop. !!");
++    if (panelState.enabled) sendPanelErr(cmd, "INVALID_STATE", "cutting");
++    while (Serial.available() > 0) Serial.read();
++    return;
++  }
++
+   switch (cmd) {
+     case 'h':
+       homeAxisToIndex();

@@ -1,0 +1,10 @@
+(version 1)
+# Later rules win. +120V, the floating gate drive (0 to 120 V) and the electrode side are kept apart from everything else
+(rule "power 0 V to signals" (condition "A.NetClass == 'RET' && B.NetClass == 'Default'") (constraint clearance (min 0.5mm)))
+(rule "120 V input to everything else" (condition "A.NetClass == 'V120' && B.NetClass != 'V120'") (constraint clearance (min 1.5mm)))
+(rule "floating gate drive to everything else" (condition "A.NetClass == 'FLT' && B.NetClass != 'FLT'") (constraint clearance (min 1.5mm)))
+(rule "electrode side to everything else" (condition "A.NetClass == 'OUT' && B.NetClass != 'OUT'") (constraint clearance (min 1.5mm)))
+(rule "between electrode-side nets" (condition "A.NetClass == 'OUT' && B.NetClass == 'OUT' && A.NetName != B.NetName") (constraint clearance (min 1.5mm)))
+(rule "pins of the TO-220 switch" (condition "A.memberOfFootprint('Q1') && B.memberOfFootprint('Q1')") (constraint clearance (min 0.6mm)))
+(rule "pins of the isolated supply" (condition "A.memberOfFootprint('U2') && A.NetClass == 'FLT' && B.NetClass != 'FLT'") (constraint clearance (min 0.75mm)))
+(rule "pins of the isolated supply, input side" (condition "A.memberOfFootprint('U2') && A.NetClass != 'FLT' && B.NetClass == 'FLT'") (constraint clearance (min 0.75mm)))

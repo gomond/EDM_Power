@@ -1,0 +1,24 @@
+Refs,Qty,Part
+P1,1,"15 A mains plug on 2 m of 3-core 1.5 mm2 flex, with a cable gland"
+CB1,1,"Clipsal RCBE216/30S or any 16 A C-curve 30 mA Type A RCBO (1P+N), in a small DIN enclosure"
+RT1,1,"10 ohm cold, 15 A NTC inrush limiter, 100 J or more, such as Ametherm SL32 10015"
+K1,1,"Omron G7L-2A-TUB-CB-DC12 (25 A, 240 V AC, 12 V DC coil)"
+PS1,1,Mean Well LRS-600N2-36
+PS2 PS3,2,Mean Well LRS-50-48
+PS4,1,Mean Well LRS-50-24
+PS5,1,Mean Well LRS-75-12
+R1,1,"0.1 ohm 100 W aluminium-cased (such as HS100 0R1), on heatsink C (see case/case_parts_list.csv)"
+R2,1,"330 ohm 10 W wirewound, any make"
+R3,1,"4k7 1 W, any make"
+D6,1,"LED, any make, panel mounting"
+C1 C2 C3,3,"10,000 uF 63 V 105 C snap-in, 5 A ripple or more"
+D1 D2 D3,3,1N5404 or any 3 A 400 V diode
+D4,1,1N4007
+F1,1,"2 A time-delay 5x20 mm, in a panel or inline holder"
+SW1,1,"Red mushroom E-stop, twist to release, with 2 normally closed contacts"
+SW2,1,"Float switch, closed when the oil covers the work by 40 mm or more"
+SW3,1,85 C normally closed thermostat on the main heatsink
+SW4,1,90 C normally closed thermostat on the ignition resistor heatsink
+M1,1,"Three 120 mm 12 V fans, Arctic P12 Max or similar: 137 m3/h, 4 mmH2O, 0.29 A each (1 A in total at most)"
+not on schematic,1,"Earthed metal case (see case/case_parts_list.csv), opened only with a tool, with M6 earth stud, ring lugs and star washers"
+not on schematic,1,"1.5 mm2 250 V AC mains wire, 6 mm2 twin (2 m or more), 6 mm2 green/yellow, #250 insulated quick-connects for K1"

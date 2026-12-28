@@ -1,0 +1,10 @@
+# local backups and things that are not part of this design
+EDM_Power-backups/
+PoofTHC.kicad_sch
+# KiCad working files
+*.lck
+*.kicad_prl
+*-backups/
+_autosave-*
+fp-info-cache
+__pycache__/

@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "EDM")(type "KiCad")(uri "${KIPRJMOD}/EDM.pretty")(options "")(descr "EDM project footprints"))
+)
