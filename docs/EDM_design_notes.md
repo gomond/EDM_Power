@@ -1040,3 +1040,11 @@ File `addon_2ch_board_Y14.zip` compared with our Gerbers: the copy JLCPCB receiv
 - JLCPCB added two 1.15 mm holes in opposite corners (1.56, 98.44) and (98.44, 1.56) mm, for holding the board in assembly. They are 3.7 mm or more from any copper.
 - Mask is held back at the board edge and transistor outlines are trimmed there. Both are normal.
 - This covers the bare board only. The parts placement picture is a separate check.
+
+### JLCPCB parts placement for the add-on board (checked 2026-12-29)
+
+Seen in JLCPCB's viewer after its engineer's adjustments. Good to approve.
+
+- All 69 parts have the stock numbers in our BOM, all on the top side, none left out.
+- All 20 parts with a pin 1 match `addon_2ch_pin1_check.png`, and the legs sit on their pads.
+- The engineer revised U105, U205, U106, U206, U108 and U208. The page does not say what changed; all six are right as now shown.
