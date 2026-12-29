@@ -1,0 +1,15 @@
+﻿On the board,What,Part number,element14 order code,Fitted per board,Buy for 1 board,Buy for 2 boards,Cost for 1 (A$ inc GST),Cost for 2 (A$ inc GST),Notes
+Q102 Q202,Power transistor,Vishay IRFP460PBF,8649448,2,2,4,27.43,54.87,Big 3-leg part. Cheaper at Mouser when last checked (about A$6.68 each for 10). Buy from a known shop: fakes are common.
+D2 D6,Dual Schottky diode,ST STPS20200CT,2806760,2,2,4,7.7,15.4,"Any MBR20200CT is also fine and cheaper (2675114, A$2.38)."
+D103 D203,Surge clamp (TVS),Littelfuse 1.5KE160A,3361175,2,2,4,3.41,6.82,"Must end in A, not CA. The stripe matters when fitting."
+R102 R202,0.1 ohm 5 W 1% resistor,Bourns MT5-0R1F1,4582797,2,2,4,8.62,17.25,"Replaces the Ohmite 15FR100E, which is discontinued. Only 25 in stock."
+R1,4.7 k 1 W 5% resistor,Multicomp MOR01SJ0472A10,1357891,1,1,2,0.13,0.25,"Any 4.7 k 1 W axial, body up to about 10 x 3.6 mm."
+C1,4.7 uF 100 V film capacitor,KEMET R60EN4470AA30K,2763181,1,1,2,4.48,8.95,"Same as the WIMA MKS4D044705G00KSSD. 22.5 mm between legs, no more than 10.5 mm thick."
+C2 C3 C4,470 uF 63 V capacitor,Panasonic EEUFR1J471,2508149,3,3,6,11.88,19.6,"12.5 mm across, 5 mm between legs. Do not swap for a general-purpose type. The minus stripe matters."
+D1,"3 mm LED, red",Kingbright L-934ID,1142517,1,5,5,1.74,1.74,Any 3 mm LED. Sold in fives. Long leg is plus.
+F1 (holder),Mini blade fuse holder,Keystone 3568,2504685,1,1,2,1.84,3.67,Maker lists it for this fuse family.
+F1 (fuse),10 A 58 V DC mini blade fuse,Littelfuse 0997010.WXN,2748835,1,4,6,5.46,8.18,"Includes spares. Must be 58 V: an ordinary car fuse is only 32 V. Slower, 10 to 14 working days."
+J1,"10-way boxed header, straight",Multicomp MC-254-10-00-ST-DIP,2843527,1,1,2,0.3,0.6,"Any 2 x 5, 2.54 mm boxed header. The notch must match the board drawing."
+J2,3-way 5.08 mm screw terminal,Phoenix 1715734,3041530,1,1,2,2.79,5.59,
+U103 U203,Isolated 12 V to 12 V supply,Traco TBA 1-1212,3259979,2,2,4,11.59,23.19,NOT the TBA 1-1212E: its input pins are reversed. Mornsun B1212S-1WR3 or Murata MEE1S1212SC also suit.
+,Total,,,,,,87.37,166.11,Before delivery. Prices seen 2026-12-29

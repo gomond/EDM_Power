@@ -510,7 +510,7 @@ Every footprint's pads match the symbol's pins. Printable copies: [add-on Rev B]
 | Part | Choice | Why |
 |---|---|---|
 | U103, U203 | B1212S-1WR3, or Murata MEE1S1212SC | About $1 at LCSC. Same pin order expected: check the sheet of the brand bought |
-| R102, R202 | Ohmite 15FR100E, 0.1 ohm 5 W | Metal element, to survive the 1.9 J fault pulse better than a small SMD part |
+| R102, R202 | Bourns MT5-0R1F1, 0.1 ohm 5 W (was Ohmite 15FR100E, discontinued) | Metal element, to survive the 1.9 J fault pulse better than a small SMD part |
 | D2, D6 | STPS20200CT, or MBR20200CT | onsemi lists its MBR20200CT as obsolete. Other makers still list it |
 | C2-C4 | Panasonic EEU-FR1J471, 470 uF 63 V | 1.995 A ripple each, 27 mohm |
 | C1 | WIMA MKS4D044705G00KSSD | 4.7 uF 100 V, 22.5 mm pitch |
@@ -535,8 +535,7 @@ ISO6741 without F is needed (default output high). Buy plain TLV7031DBVR, not th
 - About US$160 for four boards for the main parts, from web listings of unknown date. Q2 is about US$35 of that (AU$6.68 each for 10, converted roughly). Small parts, PCBs,
   heatsink, shipping and tax are extra.
 - Q2 supply: solved by the IRFP460, common and in stock (section 15).
-- Before ordering, check: STPS20200CT surge rating (needs about 220 A for a few ms), 15FR100E size and lead spacing against its
-  30.48 mm footprint, and that the 0997 fuse fits the 3568 holder.
+- STPS20200CT surge, 0.1 ohm resistor size and fuse fit: checked on paper, see the shopping list notes at the end.
 - Main board parts: see section 22.
 
 ## 21. Add-on board layout (2026-12-28)
@@ -561,7 +560,7 @@ schematic. 8 warnings remain: the D2 and D6 outlines run off the board edge, whi
 
 ### Before ordering boards
 
-- Measure or confirm from datasheets: 15FR100E (30.48 mm lead spacing), 0997 fuse in the 3568 holder, and SIP-4 module pin order.
+- Resistor, fuse and SIP-4 pin order: checked on paper, see the shopping list notes at the end.
 - Bench-test the IRFP460 on the first board (section 15).
 - Print [addon_2ch_board_1to1.pdf](addon_2ch_board_1to1.pdf) at 100% and lay the real parts on it.
 - Not checked: heating of copper, and the effect of real track inductance on the simulated pulses. Build and test one board first.
@@ -1048,3 +1047,14 @@ Seen in JLCPCB's viewer after its engineer's adjustments. Good to approve.
 - All 69 parts have the stock numbers in our BOM, all on the top side, none left out.
 - All 20 parts with a pin 1 match `addon_2ch_pin1_check.png`, and the legs sit on their pads.
 - The engineer revised U105, U205, U106, U206, U108 and U208. The page does not say what changed; all six are right as now shown.
+
+### Shopping list for the 19 hand-soldered parts of the add-on board (2026-12-29)
+
+`addon_2ch/shopping_list_hand_solder.pdf` (to print) and `.csv`: element14 Australia codes, stock and prices seen that day.
+About A$87 for one board, A$166 for two, with GST, before delivery. Nothing bought yet. Reference list checked against the board: 19 here plus 69 from JLCPCB, none missing or doubled.
+
+- **R102, R202:** the Ohmite 15FR100E is discontinued. Use Bourns MT5-0R1F1: 22.6 x 8.5 mm body, 1.0 mm leads (sizes from a web extract), fits the 1.2 mm holes at 30.48 mm. The schematic still names the Ohmite.
+- **U103, U203:** Traco TBA 1-1212 datasheet read: 1 = -Vin, 2 = +Vin, 3 = -Vout, 4 = +Vout, as on the board. **TBA 1-1212E has pins 1 and 2 reversed: never use it.**
+- **C1:** KEMET R60EN4470AA30K, 26.5 x 8.5 mm. Parts 12 mm thick leave only about 0.2 mm to C2 and C3.
+- **D2, D6:** 180 A for 10 ms per diode (MBR20200CT 150 A), two diodes in parallel, against about 220 A for a few ms. Enough if they share reasonably evenly.
+- **F1:** Keystone's listing names the Littelfuse 297/997 family. No DC voltage rating for the holder was found.

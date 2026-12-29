@@ -24,7 +24,8 @@ full design record, imported from an earlier claude.ai chat.
 - The channel exists only in `addon_2ch/machining_channel.kicad_sch`, used twice per board.
 - READY high = boards charged and Q903 on. Channels are held off in hardware until then.
 - Add-on board is at **Rev C** (Q102 and Q202 changed to TO-247): all parts chosen with footprints (section 20, `addon_2ch/addon_2ch_parts_list.csv`).
-- Isolated supply modules are 1 = -Vin, 2 = +Vin. Earlier revisions had this swapped: do not build from them.
+- Hand-solder shopping list: `addon_2ch/shopping_list_hand_solder.pdf`. The 0.1 ohm resistor is now Bourns MT5-0R1F1 (Ohmite discontinued).
+- Isolated supply modules are 1 = -Vin, 2 = +Vin (never Traco TBA 1-1212**E**, which is reversed). Earlier revisions had this swapped: do not build from them.
 - Add-on PCB is laid out (section 21): 100 x 100 mm, 2 layers, DRC clean. Keep `addon_2ch.kicad_dru`: it holds the high-voltage spacing rules.
 - Main board PCB is laid out (section 23): 160 x 100 mm, 2 layers, DRC clean. Keep `EDM_Power.kicad_dru`. J3 and J4 pins are now confirmed by the control board.
 - DRC can pass a poor layout: also look at the copper for cut planes.

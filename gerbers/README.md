@@ -18,7 +18,7 @@ Upload one zip per board. All are 2 layers, 1.6 mm FR4, smallest track 0.25 mm, 
 ## Before ordering
 
 - **Order and test the add-on board first**, before paying for the main board in 2 oz.
-- Print each `docs/*_board_1to1.pdf` at 100% and lay the real parts on it. Fuse holder, 15FR100E, SIP-4 modules, relays, M5 lugs and the Pico matter most.
+- Print each `docs/*_board_1to1.pdf` at 100% and lay the real parts on it. Fuse holder, 0.1 ohm resistor, SIP-4 modules, relays, M5 lugs and the Pico matter most.
 - Test the CM200DY-12H. On the first add-on board, bench-test Q2 (IRFP460) with the gap shorted: its maker does not guarantee it for this use. IXTH30N25L2 fits the same holes and is guaranteed.
 
 ## Having the small parts fitted: add-on board
