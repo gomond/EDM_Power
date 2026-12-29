@@ -1009,3 +1009,16 @@ One zip per board in `gerbers/`, with previews. Order details: [gerbers/README.m
   29 were caught and 19 were under solid copper. None was wrongly passed.
 - This proves the files match the boards, not that the circuits work.
 - Smallest gap on the main board is 0.18 mm: ask the maker before choosing 2 oz copper.
+
+### Assembly files for the add-on board (2026-12-29)
+
+`gerbers/assembly/`: BOM and CPL for JLCPCB, 69 surface-mount parts of 23 kinds, plus a pin 1 picture. How to use them: `gerbers/README.md`.
+
+- Checked: references, values and positions agree with the schematic and KiCad's own export. Stock numbers, sizes and values were read from a JLCPCB parts index on 2026-12-29, about US$22 of parts per board.
+- 10 of the 23 kinds are "extended" parts there, with a fee each: both zeners, 10uF, TS5A3159, TMUX6219, 74LVC1G32, OPA197, ISO6741, TLV7031, L78L05.
+- D104, D105 and their twins are 350 mW versions (R+O). Neither should carry more than a few mA.
+- **Uploaded to JLCPCB for a quote on 2026-12-29, not ordered.** All 23 kinds matched the intended stock numbers. All 20 parts with a pin 1 were compared with the pin 1 picture in its preview.
+  Found and fixed: U105 and U205 (SOT-89) were half a turn out and 0.64 mm too far from their leg pads. The script now corrects both. The preview is a guide: JLCPCB's own placement picture after ordering is the final check.
+- Quote: 5 bare boards, 2 of them assembled, Economic, lead-free HASL: A$122.51 before shipping (parts A$60.99, extended part fees A$37.83, setup and stencil A$14.98, bare boards A$6.66).
+- Set "Confirm Production file" and "Confirm Parts Placement" to Yes, each with "Do not confirm automatically" ticked: without the tick JLCPCB goes ahead after 48 and 72 hours. The page forgets some settings after sign-in.
+- Main, ignition and control boards: not done yet.

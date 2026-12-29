@@ -40,6 +40,7 @@ full design record, imported from an earlier claude.ai chat.
 - Heatsinks and case are at **Rev B** (section 33): `case/case_layout.py` holds all positions and checks (rerun it after any change), not built. Channel heatsinks are **live and one per board**: never join two boards on one heatsink. D6's tab is ELECTRODE: insulate it.
 - Heat limits: Pico 64 C, main board 70 C, SW3 85 C. R934 (7k15) sets the first two together with `TEMP_HOT_MV`: do not change R927, it also sets the short timer and safety loop.
 - Gerbers for all four boards are in `gerbers/` (section 34), not ordered. After any board change run `bash gerbers/make_gerbers.sh`: it remakes, checks and zips them.
+- JLCPCB assembly files (add-on board only, small parts only) are in `gerbers/assembly/`: remake with `gerbers/make_assembly.py` after any change to that board. Part rotations were checked in JLCPCB's preview on 2026-12-29 (U105 and U205 needed turning and moving: the script now does it). Quoted, not ordered. Do not fetch from easyeda.com: its robots.txt bars Claude.
 - Open issues are in sections 8, 10 and 14 to 34 of the design notes.
 
 ## Working in KiCad

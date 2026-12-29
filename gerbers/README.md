@@ -21,6 +21,19 @@ Upload one zip per board. All are 2 layers, 1.6 mm FR4, smallest track 0.25 mm, 
 - Print each `docs/*_board_1to1.pdf` at 100% and lay the real parts on it. Fuse holder, 15FR100E, SIP-4 modules, relays, M5 lugs and the Pico matter most.
 - Test the CM200DY-12H. On the first add-on board, bench-test Q2 (IRFP460) with the gap shorted: its maker does not guarantee it for this use. IXTH30N25L2 fits the same holes and is guaranteed.
 
+## Having the small parts fitted (add-on board only so far)
+
+For JLCPCB: 69 small surface-mount parts, all on the front. You solder the other 19, including Q102, Q202, D2 and D6, which must be lined up with the heatsink first.
+
+1. Upload `addon_2ch_board.zip`, turn on PCB Assembly, top side, and choose the smallest number of assembled boards offered.
+2. Upload `assembly/addon_2ch_BOM_jlcpcb.csv` as the BOM and `assembly/addon_2ch_CPL_jlcpcb.csv` as the CPL.
+3. All 69 parts should match. Look first at TS5A3159: only 158 were in stock on 2026-12-29. Do not accept a substitute for a chip without checking it.
+4. **Compare the placement preview with `assembly/addon_2ch_pin1_check.png`: 20 parts, red dot = pin 1 (on D104, D105, D204, D205 it is the banded end).** All 20 matched in
+   JLCPCB's preview on 2026-12-29, after U105 and U205 were turned and moved 0.64 mm. Check again in the placement picture JLCPCB sends after the order, before approving it.
+5. If the page asks for edge rails, let JLCPCB add them: the nearest small part is 2.6 mm (centre) from the edge.
+
+`make_assembly.py` remakes these files from the board. Run it after any change to the add-on board.
+
 ## If a board changes
 
 Run `bash gerbers/make_gerbers.sh` from the EDM_Power folder in Git Bash. Never send an old zip after editing a board.
