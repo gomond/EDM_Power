@@ -17,13 +17,13 @@ full design record, imported from an earlier claude.ai chat.
 - Main board schematic (`EDM_Power.kicad_sch`) is at **Rev H**: protection (section 16), precharge and headers for four add-on boards (section 19), all parts chosen with footprints (section 22, `main_board_parts_list.csv`). Its own footprints are in `EDM.pretty`.
 - Machining stage (section 14 of the design notes): drawn, ERC clean, stable in simulation with generic models.
   Rev B was unstable: do not reuse its op-amp loop.
-- Q2 is **IXTP30N25L2** (section 15). D5 must be 9.1 V, not 6.8 V.
+- Q2 is **IRFP460PBF** in TO-247 (section 15): cheap and in stock, but not guaranteed for linear use, so it needs a bench test. **IXTH30N25L2** fits the same holes and is guaranteed. D5 stays 9.1 V. Do not use the old IXTP30N25L2.
 - TRIP high = everything off, latched. The machining supply is now 36 V, to cover the IGBT cutoff's drop.
 - Signals: OFF high = channel off. HOLD high = keep the stored gate level.
 - Simulation scripts are in `simulation/` (KiCad's ngspice, generic part models).
 - The channel exists only in `addon_2ch/machining_channel.kicad_sch`, used twice per board.
 - READY high = boards charged and Q903 on. Channels are held off in hardware until then.
-- Add-on board is at **Rev B**: all parts chosen with footprints (section 20, `addon_2ch/addon_2ch_parts_list.csv`).
+- Add-on board is at **Rev C** (Q102 and Q202 changed to TO-247): all parts chosen with footprints (section 20, `addon_2ch/addon_2ch_parts_list.csv`).
 - Isolated supply modules are 1 = -Vin, 2 = +Vin. Earlier revisions had this swapped: do not build from them.
 - Add-on PCB is laid out (section 21): 100 x 100 mm, 2 layers, DRC clean. Keep `addon_2ch.kicad_dru`: it holds the high-voltage spacing rules.
 - Main board PCB is laid out (section 23): 160 x 100 mm, 2 layers, DRC clean. Keep `EDM_Power.kicad_dru`. J3 and J4 pins are now confirmed by the control board.
@@ -37,7 +37,7 @@ full design record, imported from an earlier claude.ai chat.
 - Arduino link is at **Rev A** (section 30): `control/firmware/arduino_link/`, applied on 2026-12-28 to the user's local `Documents/Arduino/ArduinoEDM`, pushed to `gomond/ArduinoEDM` on 2026-12-29. The user's own local edit `LIMIT_ACTIVE_LOW = false` was left uncommitted: GitHub still has true. Keep both copies the same. Tests are in `simulation/arduino_link/`. 
 - The desktop panel (`edm_panel_qtpy` in that folder) has a Cut screen (section 31), pushed on 2026-12-29. Panel tests must not touch its saved settings in the registry: use `simulation/arduino_link/panel_check.py` as it is.
 - Mains side is at **Rev A** (section 32): `mains/`, schematic only, not built, needs a licensed electrician. Ready-made Mean Well supplies, no transformers. PS1 is 36 V, **16 A average at most** (8 x 5 A at 40% on). The Pico enforces this (`SUPPLY_MAX_DA` in `edm_logic.h`); the panel's `cut_screen.py` has the same number for display: change both together. Earth only the WORK side, never 0 V or GND.
-- Heatsinks and case are at **Rev A** (section 33): `case/case_layout.py` holds all positions and checks (rerun it after any change), not built. Channel heatsinks are **live and one per board**: never join two boards on one heatsink. D6's tab is ELECTRODE: insulate it.
+- Heatsinks and case are at **Rev B** (section 33): `case/case_layout.py` holds all positions and checks (rerun it after any change), not built. Channel heatsinks are **live and one per board**: never join two boards on one heatsink. D6's tab is ELECTRODE: insulate it.
 - Heat limits: Pico 64 C, main board 70 C, SW3 85 C. R934 (7k15) sets the first two together with `TEMP_HOT_MV`: do not change R927, it also sets the short timer and safety loop.
 - Gerbers for all four boards are in `gerbers/` (section 34), not ordered. After any board change run `bash gerbers/make_gerbers.sh`: it remakes, checks and zips them.
 - Open issues are in sections 8, 10 and 14 to 34 of the design notes.

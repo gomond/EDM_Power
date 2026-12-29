@@ -24,20 +24,20 @@ def speed(fans=2,eff=.7):                # eff: allowance for the sagging fan cu
 def rsink(v):                            # one full row, forced air: flat-plate heat transfer over a 75 mm fin, with fin efficiency
     h=.664*(v*L/NU)**.5*PR**(1/3)*KA/L; m=math.sqrt(2*h/(K*FIN)); eta=math.tanh(m*FH)/(m*FH)
     return 1/(h*(2*NG*FH*L*eta+NG*GAP*L))
-def spread(r1=.007,r2=.040): return math.log(r2/r1)/(2*math.pi*K*BASE)       # from under one device out to the average of the base
+def spread(r1=.0085,r2=.040): return math.log(r2/r1)/(2*math.pi*K*BASE)       # from under one device out to the average of the base
 # --- heat
 VSUP=36.0
 def heat(ch,amps,duty,vgap,fp=20e3):
     iav=ch*amps*duty; ipk=ch*amps
     vigbt=.9+.012*iav; bus=VSUP-.1*iav-vigbt                        # boards store charge, so the IGBT and R1 carry near-steady current
     vd2=.75 if amps*2>5 else .65
-    vq=max(bus-vd2-.1*amps-vgap,.28*amps)                           # what is left over is across Q2
+    vq=max(bus-vd2-.1*amps-vgap,.5*amps)                           # what is left over is across Q2
     q=vq*amps*duty; d2=vd2*2*amps*duty; rs=.1*amps*amps*duty        # per Q2, per D2 (two channels), per sense resistor
     r75=min(.38e-3*fp,28)
     return dict(iav=iav,q=q,d2=d2,rs=rs,board=2*q+d2,igbt=vigbt*iav+3,r1=.1*iav*iav*1.1,r75=r75,vq=vq)
 CASES=[('8 x 5 A, 40% on, normal gap 25 V',8,5,.40,25),('6 x 5 A, 50% on, normal gap 25 V',6,5,.50,25),('8 x 5 A, 40% on, dirty gap 18 V all the time',8,5,.40,18),
        ('8 x 5 A, 40% on, gap SHORTED all the time',8,5,.40,0)]
-RJC,RCS,RPAD=.35,.50,.9
+RJC,RCS,RPAD=.45,.24,.9                  # Q2 = IRFP460 in TO-247 (IXTH30N25L2 is lower: .35 junction to case)
 def temps(c,amb,v,rs=None):
     h=heat(*c[1:]); boards=c[1]/2; r=rs or rsink(v); mc=RHO*CP*v*AFLOW if v else 1e9
     nA=min(boards,2); nB=boards-nA; out={}; t=amb

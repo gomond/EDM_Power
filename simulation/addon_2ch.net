@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\gomond\\OneDrive\\Documents\\KiCad\\EDM_Power\\addon_2ch\\addon_2ch.kicad_sch")
-		(date "2026-12-28T18:16:31")
+		(date "2026-12-29T15:31:21")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -11,8 +11,8 @@
 			(title_block
 				(title "EDM 2-channel add-on board (2 x 5 A)")
 				(company)
-				(rev "B")
-				(date "2026-12-28")
+				(rev "C")
+				(date "2026-12-29")
 				(source "addon_2ch.kicad_sch")
 				(comment
 					(number "1")
@@ -59,8 +59,8 @@
 			(title_block
 				(title "EDM machining channel (5 A)")
 				(company)
-				(rev "B")
-				(date "2026-12-28")
+				(rev "C")
+				(date "2026-12-29")
 				(source "machining_channel.kicad_sch")
 				(comment
 					(number "1")
@@ -107,8 +107,8 @@
 			(title_block
 				(title "EDM machining channel (5 A)")
 				(company)
-				(rev "B")
-				(date "2026-12-28")
+				(rev "C")
+				(date "2026-12-29")
 				(source "machining_channel.kicad_sch")
 				(comment
 					(number "1")
@@ -2129,13 +2129,13 @@
 		)
 		(comp
 			(ref "Q102")
-			(value "IXTP30N25L2")
-			(footprint "Package_TO_SOT_THT:TO-220-3_Vertical")
+			(value "IRFP460")
+			(footprint "Package_TO_SOT_THT:TO-247-3_Vertical")
 			(fields
 				(field
-					(name "Part") "IXTP30N25L2")
+					(name "Part") "IRFP460PBF")
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-220-3_Vertical")
+					(name "Footprint") "Package_TO_SOT_THT:TO-247-3_Vertical")
 				(field
 					(name "Datasheet")
 				)
@@ -2150,7 +2150,7 @@
 			)
 			(property
 				(name "Part")
-				(value "IXTP30N25L2")
+				(value "IRFP460PBF")
 			)
 			(property
 				(name "Sheetname")
@@ -4457,13 +4457,13 @@
 		)
 		(comp
 			(ref "Q202")
-			(value "IXTP30N25L2")
-			(footprint "Package_TO_SOT_THT:TO-220-3_Vertical")
+			(value "IRFP460")
+			(footprint "Package_TO_SOT_THT:TO-247-3_Vertical")
 			(fields
 				(field
-					(name "Part") "IXTP30N25L2")
+					(name "Part") "IRFP460PBF")
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-220-3_Vertical")
+					(name "Footprint") "Package_TO_SOT_THT:TO-247-3_Vertical")
 				(field
 					(name "Datasheet")
 				)
@@ -4478,7 +4478,7 @@
 			)
 			(property
 				(name "Part")
-				(value "IXTP30N25L2")
+				(value "IRFP460PBF")
 			)
 			(property
 				(name "Sheetname")
@@ -6900,7 +6900,7 @@
 		(net
 			(code "1")
 			(name "+3V3")
-			(class "Default")
+			(class "CTRL")
 			(node
 				(ref "C107")
 				(pin "1")
@@ -6960,7 +6960,7 @@
 		(net
 			(code "2")
 			(name "+12V")
-			(class "Default")
+			(class "CTRL")
 			(node
 				(ref "C101")
 				(pin "1")
@@ -6993,7 +6993,7 @@
 		(net
 			(code "3")
 			(name "/+33V")
-			(class "Default")
+			(class "PWR")
 			(node
 				(ref "C1")
 				(pin "1")
@@ -7040,7 +7040,7 @@
 		(net
 			(code "4")
 			(name "/0VP")
-			(class "Default")
+			(class "PWR")
 			(node
 				(ref "C1")
 				(pin "2")
@@ -7089,7 +7089,7 @@
 		(net
 			(code "5")
 			(name "/Channel A/+5F")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C104")
 				(pin "1")
@@ -7156,7 +7156,7 @@
 		(net
 			(code "6")
 			(name "/Channel A/+12F")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C102")
 				(pin "1")
@@ -7200,7 +7200,7 @@
 		(net
 			(code "7")
 			(name "/Channel A/FAULT_F")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U104")
 				(pin "11")
@@ -7216,7 +7216,7 @@
 		(net
 			(code "8")
 			(name "/Channel A/GATE")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "D104")
 				(pin "1")
@@ -7249,7 +7249,7 @@
 		(net
 			(code "9")
 			(name "/Channel A/HOLD_ANY")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U106")
 				(pin "6")
@@ -7264,7 +7264,7 @@
 		(net
 			(code "10")
 			(name "/Channel A/HOLD_F")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U104")
 				(pin "12")
@@ -7280,7 +7280,7 @@
 		(net
 			(code "11")
 			(name "/Channel A/IREF")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C106")
 				(pin "1")
@@ -7306,7 +7306,7 @@
 		(net
 			(code "12")
 			(name "/Channel A/OFF_F")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U104")
 				(pin "14")
@@ -7328,7 +7328,7 @@
 		(net
 			(code "13")
 			(name "/Channel A/SN")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "D103")
 				(pin "2")
@@ -7371,7 +7371,7 @@
 		(net
 			(code "14")
 			(name "/Channel A/VLVL")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C109")
 				(pin "1")
@@ -7392,7 +7392,7 @@
 		(net
 			(code "15")
 			(name "/Channel B/+5F")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C204")
 				(pin "1")
@@ -7459,7 +7459,7 @@
 		(net
 			(code "16")
 			(name "/Channel B/+12F")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C202")
 				(pin "1")
@@ -7503,7 +7503,7 @@
 		(net
 			(code "17")
 			(name "/Channel B/FAULT_F")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U204")
 				(pin "11")
@@ -7519,7 +7519,7 @@
 		(net
 			(code "18")
 			(name "/Channel B/GATE")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "D204")
 				(pin "1")
@@ -7552,7 +7552,7 @@
 		(net
 			(code "19")
 			(name "/Channel B/HOLD_ANY")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U206")
 				(pin "6")
@@ -7567,7 +7567,7 @@
 		(net
 			(code "20")
 			(name "/Channel B/HOLD_F")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U204")
 				(pin "12")
@@ -7583,7 +7583,7 @@
 		(net
 			(code "21")
 			(name "/Channel B/IREF")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C206")
 				(pin "1")
@@ -7609,7 +7609,7 @@
 		(net
 			(code "22")
 			(name "/Channel B/OFF_F")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U204")
 				(pin "14")
@@ -7631,7 +7631,7 @@
 		(net
 			(code "23")
 			(name "/Channel B/SN")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "D203")
 				(pin "2")
@@ -7674,7 +7674,7 @@
 		(net
 			(code "24")
 			(name "/Channel B/VLVL")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C209")
 				(pin "1")
@@ -7695,7 +7695,7 @@
 		(net
 			(code "25")
 			(name "/ELECTRODE")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C102")
 				(pin "2")
@@ -7996,7 +7996,7 @@
 		(net
 			(code "26")
 			(name "/FAULT_A")
-			(class "Default")
+			(class "CTRL")
 			(node
 				(ref "J1")
 				(pin "9")
@@ -8013,7 +8013,7 @@
 		(net
 			(code "27")
 			(name "/FAULT_B")
-			(class "Default")
+			(class "CTRL")
 			(node
 				(ref "J1")
 				(pin "10")
@@ -8030,7 +8030,7 @@
 		(net
 			(code "28")
 			(name "/HOLD")
-			(class "Default")
+			(class "CTRL")
 			(node
 				(ref "J1")
 				(pin "6")
@@ -8058,7 +8058,7 @@
 		(net
 			(code "29")
 			(name "/ISET_PWM")
-			(class "Default")
+			(class "CTRL")
 			(node
 				(ref "J1")
 				(pin "5")
@@ -8081,7 +8081,7 @@
 		(net
 			(code "30")
 			(name "/MACH_BUS")
-			(class "Default")
+			(class "MACH")
 			(node
 				(ref "D103")
 				(pin "1")
@@ -8116,7 +8116,7 @@
 		(net
 			(code "31")
 			(name "/OFF_A")
-			(class "Default")
+			(class "CTRL")
 			(node
 				(ref "J1")
 				(pin "7")
@@ -8138,7 +8138,7 @@
 		(net
 			(code "32")
 			(name "/OFF_B")
-			(class "Default")
+			(class "CTRL")
 			(node
 				(ref "J1")
 				(pin "8")
@@ -8160,7 +8160,7 @@
 		(net
 			(code "33")
 			(name "GND")
-			(class "Default")
+			(class "CTRL")
 			(node
 				(ref "C101")
 				(pin "2")
@@ -8233,7 +8233,7 @@
 		(net
 			(code "34")
 			(name "Net-(D1-A)")
-			(class "Default")
+			(class "PWR")
 			(node
 				(ref "D1")
 				(pin "2")
@@ -8249,7 +8249,7 @@
 		(net
 			(code "35")
 			(name "Net-(D105-A)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C105")
 				(pin "1")
@@ -8276,7 +8276,7 @@
 		(net
 			(code "36")
 			(name "Net-(D105-K)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C105")
 				(pin "2")
@@ -8302,7 +8302,7 @@
 		(net
 			(code "37")
 			(name "Net-(D205-A)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C205")
 				(pin "1")
@@ -8329,7 +8329,7 @@
 		(net
 			(code "38")
 			(name "Net-(D205-K)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C205")
 				(pin "2")
@@ -8355,7 +8355,7 @@
 		(net
 			(code "39")
 			(name "Net-(J2-Pin_1)")
-			(class "Default")
+			(class "PWR")
 			(node
 				(ref "F1")
 				(pin "1")
@@ -8371,7 +8371,7 @@
 		(net
 			(code "40")
 			(name "Net-(Q104-B)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "Q104")
 				(pin "1")
@@ -8392,7 +8392,7 @@
 		(net
 			(code "41")
 			(name "Net-(Q204-B)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "Q204")
 				(pin "1")
@@ -8413,7 +8413,7 @@
 		(net
 			(code "42")
 			(name "Net-(R107-Pad2)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "R107")
 				(pin "2")
@@ -8428,7 +8428,7 @@
 		(net
 			(code "43")
 			(name "Net-(R207-Pad2)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "R207")
 				(pin "2")
@@ -8443,7 +8443,7 @@
 		(net
 			(code "44")
 			(name "Net-(U104-OUTB)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "R109")
 				(pin "1")
@@ -8459,7 +8459,7 @@
 		(net
 			(code "45")
 			(name "Net-(U107-D)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "R105")
 				(pin "1")
@@ -8475,7 +8475,7 @@
 		(net
 			(code "46")
 			(name "Net-(U109-+)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C112")
 				(pin "1")
@@ -8496,7 +8496,7 @@
 		(net
 			(code "47")
 			(name "Net-(U109--)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "R116")
 				(pin "2")
@@ -8517,7 +8517,7 @@
 		(net
 			(code "48")
 			(name "Net-(U204-OUTB)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "R209")
 				(pin "1")
@@ -8533,7 +8533,7 @@
 		(net
 			(code "49")
 			(name "Net-(U207-D)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "R205")
 				(pin "1")
@@ -8549,7 +8549,7 @@
 		(net
 			(code "50")
 			(name "Net-(U209-+)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "C212")
 				(pin "1")
@@ -8570,7 +8570,7 @@
 		(net
 			(code "51")
 			(name "Net-(U209--)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "R216")
 				(pin "2")
@@ -8591,7 +8591,7 @@
 		(net
 			(code "52")
 			(name "unconnected-(U102-NC-Pad1)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U102")
 				(pin "1")
@@ -8602,7 +8602,7 @@
 		(net
 			(code "53")
 			(name "unconnected-(U102-NC-Pad5)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U102")
 				(pin "5")
@@ -8613,7 +8613,7 @@
 		(net
 			(code "54")
 			(name "unconnected-(U102-NC-Pad8)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U102")
 				(pin "8")
@@ -8624,7 +8624,7 @@
 		(net
 			(code "55")
 			(name "unconnected-(U106-Pad1)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U106")
 				(pin "1")
@@ -8634,7 +8634,7 @@
 		(net
 			(code "56")
 			(name "unconnected-(U202-NC-Pad1)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U202")
 				(pin "1")
@@ -8645,7 +8645,7 @@
 		(net
 			(code "57")
 			(name "unconnected-(U202-NC-Pad5)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U202")
 				(pin "5")
@@ -8656,7 +8656,7 @@
 		(net
 			(code "58")
 			(name "unconnected-(U202-NC-Pad8)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U202")
 				(pin "8")
@@ -8667,7 +8667,7 @@
 		(net
 			(code "59")
 			(name "unconnected-(U206-Pad1)")
-			(class "Default")
+			(class "ELEC")
 			(node
 				(ref "U206")
 				(pin "1")

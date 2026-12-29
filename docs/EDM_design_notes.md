@@ -5,7 +5,7 @@ This is an organised
 record of the design content, not a word-for-word transcript. Items under "Review
 notes" at the end were added during the import and were not in the chat.
 
-**Latest: main board Rev F plus four add-on boards Rev B (sections 18-20). Section 20 overrides values in 18 and 19.**
+**Latest: main board Rev H (section 22), four add-on boards Rev C (sections 15, 20, 21), ignition and control boards Rev A. Later sections override earlier ones.**
 **Rev D text below is the earlier single-project version.**
 
 **Status: draft. The machining stage (sections 14-15) and protection (section 16) are drawn in KiCad as Rev D
@@ -345,6 +345,23 @@ short on the first pulse.
 
 Still to confirm: small-quantity stock (DigiKey showed factory stock, 24 week lead time), and a bench test of one channel.
 
+### Q2 changed to the IRFP460, TO-247 (add-on Rev C, 2026-12-29)
+
+**Decided:** the add-on board now takes a TO-247, fitted with the IRFP460 first. The rest of section 15 above describes the earlier IXTP30N25L2.
+
+Mouser Australia, AUD for 10: IXTP30N25L2 (TO-220) minimum order 300; IXTA30N25L2 (D2PAK) $156.70, in stock; IXTH30N25L2 (TO-247) $343.40, 20 days;
+**IRFP460PBF (TO-247) $66.80, 8,821 in stock.**
+
+- `simulation/irfp460_cases.py`: with a model fitted by eye to the Vishay 91237 graphs, the IRFP460 works in all 14 channel cases with no other part changed. Peaks are up to
+  about 11% higher and it rings a little longer. Stuck full on, it settles at 8.8 A (IXTP 8.5 A) after an 18 A peak (IXTP 14 A). D5 can stay 9.1 V.
+- Heat: 0.45 + 0.24 C/W against 0.85, so the chip runs cooler: about 126 C at the 70 C trip with the gap shorted (IXTP 136 C).
+- Hot chip (RDS(on) doubled): still 5 A at a 25 V gap; 4.4 A at 28 V, rising slowly. On the real board supply all 17 cases behave as before; capacitor ripple within 0.2 A.
+- **Weak point:** its safe-area graph stops at 10 ms and has no DC line, so repeated linear pulses are not guaranteed. The 10 ms line allows about 13 A at 28 V with an 85 C case,
+  but average heating is continuous. Whole-chip hot-spot factor (VDS x dI/dT x Rth): 0.15 normal, 0.3 dirty arc, 0.6 shorted. 1 is runaway, and an uneven chip gets there sooner.
+- **Bench test needed before building all four boards:** one channel, heatsink hot, gap shorted, longest pulses at 50% on. If it fails, fit IXTH30N25L2.
+- The TO-247 footprint takes either the IRFP460 or the guaranteed IXTH30N25L2 (same pin order), so the choice can be made after a bench test.
+- Buy Vishay IRFP460PBF from a main distributor only. Not the IRFP460A, LC, B or H: different chips.
+
 ## 16. Protection (Rev D, 2026-12-28)
 
 Printable copy: [EDM_Power_schematic_revD.pdf](EDM_Power_schematic_revD.pdf). New sheet: `protection.kicad_sch`.
@@ -483,7 +500,9 @@ Shopping list: `addon_2ch/addon_2ch_parts_list.csv`. Each schematic part has its
 Every footprint's pads match the symbol's pins. Printable copies: [add-on Rev B](addon_2ch_schematic_revB.pdf),
 [main board Rev F](EDM_Power_schematic_revF.pdf). Previous versions: `EDM_Power-backups/revE-addonA-2026-12-28`.
 
-![Add-on Rev B](images/16-addon-2ch-revB.png)
+![Add-on Rev C](images/16-addon-2ch-revC.png)
+
+**Rev C (2026-12-29):** Q102 and Q202 are now TO-247 (section 15). Nothing else changed: the netlist is identical. Print: [add-on Rev C](addon_2ch_schematic_revC.pdf).
 
 **Error fixed:** the isolated supply symbol had pins 1 and 2 swapped. Real SIP-4 modules (Murata MEE1S, RECOM RO) are 1 = -Vin,
 2 = +Vin, 3 = -Vout, 4 = +Vout. Corrected for U103/U203 and for U909 on the main board. Do not build from add-on Rev A or main Rev B-E.
@@ -513,9 +532,9 @@ ISO6741 without F is needed (default output high). Buy plain TLV7031DBVR, not th
 
 ### Cost and still open
 
-- About US$237 for four boards for the main parts, from web listings of unknown date. Q2 is US$112 of that. Small parts, PCBs,
+- About US$160 for four boards for the main parts, from web listings of unknown date. Q2 is about US$35 of that (AU$6.68 each for 10, converted roughly). Small parts, PCBs,
   heatsink, shipping and tax are extra.
-- Q2 supply: Mouser showed it as non-stocked, 53 weeks. Check TME, Newark or RS for small quantities **before ordering boards**.
+- Q2 supply: solved by the IRFP460, common and in stock (section 15).
 - Before ordering, check: STPS20200CT surge rating (needs about 220 A for a few ms), 15FR100E size and lead spacing against its
   30.48 mm footprint, and that the 0997 fuse fits the 3568 holder.
 - Main board parts: see section 22.
@@ -523,7 +542,8 @@ ISO6741 without F is needed (default output high). Buy plain TLV7031DBVR, not th
 ## 21. Add-on board layout (2026-12-28)
 
 `addon_2ch/addon_2ch.kicad_pcb`: 100 x 100 mm, 2 layers, 92 parts, all on the front. DRC: 0 errors, everything connected, matches the
-schematic. 16 warnings remain: TO-220 outlines run off the board edge, which is intended.
+schematic. 8 warnings remain: the D2 and D6 outlines run off the board edge, which is intended.
+**Rev C (2026-12-29):** Q102 and Q202 changed to TO-247, centred where they were, lead row 2.8 mm from the edge. Spacings measured again: unchanged.
 
 ![Board](images/17-addon-board-top.png)
 ![Front copper](images/18-addon-copper-front.png)
@@ -534,7 +554,7 @@ schematic. 16 warnings remain: TO-220 outlines run off the board edge, which is 
 - **Channels:** A on the left, B on the right, identical copper, 66 mm apart. Power parts are in the middle.
 - **Back copper:** mostly one ELECTRODE plane, with the control ground below the isolation gap.
 - **Isolation (measured separately from DRC):** control side to electrode side is 1.5 mm or more in tracks and pours. Inside parts it is
-  0.79 mm at U103/U203 pins and 0.64 mm between TO-220 pins, set by the parts. Clean the board well and coat it after testing.
+  0.79 mm at U103/U203 pins and 0.64 mm between the D2 and D6 pins, set by the parts. Clean the board well and coat it after testing.
   This is spacing for 120 V working voltage, **not mains-rated safety isolation**: the 35 V and 120 V supplies must be isolated from the mains.
 - Spacing rules are in `addon_2ch.kicad_dru` and were proved by planting faults.
 - Smallest features: 0.25 mm track, about 0.15 mm gap at U107 pins, 0.3 mm drill. Order 1.6 mm board, 1 oz copper or heavier.
@@ -542,7 +562,7 @@ schematic. 16 warnings remain: TO-220 outlines run off the board edge, which is 
 ### Before ordering boards
 
 - Measure or confirm from datasheets: 15FR100E (30.48 mm lead spacing), 0997 fuse in the 3568 holder, and SIP-4 module pin order.
-- Confirm Q2 can be bought in small quantity (section 20).
+- Bench-test the IRFP460 on the first board (section 15).
 - Print [addon_2ch_board_1to1.pdf](addon_2ch_board_1to1.pdf) at 100% and lay the real parts on it.
 - Not checked: heating of copper, and the effect of real track inductance on the simulated pulses. Build and test one board first.
 - Gerber files: see section 34.
@@ -909,9 +929,9 @@ Connections were checked pin by pin, and each plug against the other boards' own
 - Series connection of the LRS-50s is usual practice with D1-D3, but its datasheet text does not mention it. Ask Mean Well or the seller.
 - Main heatsink, case layout and fans: see section 33. Prices are from web listings and may be old.
 
-## 33. Heatsinks and case layout, Rev A (2026-12-29)
+## 33. Heatsinks and case layout, Rev B (2026-12-29)
 
-Drawings: [case_layout_revA.pdf](case_layout_revA.pdf) (two A3 sheets). Parts: `case/case_parts_list.csv`. Plate holes: `case/case_drill_plate.csv`.
+Drawings: [case_layout_revB.pdf](case_layout_revB.pdf) (two A3 sheets). Parts: `case/case_parts_list.csv`. Plate holes: `case/case_drill_plate.csv`.
 `case/case_layout.py` holds every position, checks the fits and makes the drawings (HTML: print to PDF from a browser). **Nothing is built or measured.**
 
 ![Case layout](images/34-case-layout.png)
@@ -928,16 +948,18 @@ Drawings: [case_layout_revA.pdf](case_layout_revA.pdf) (two A3 sheets). Parts: `
   behind its own F1 and D2. A shared heatsink would join them, and a failed board could draw through its neighbours' fuses.
 - **D6 must be insulated:** its tab is ELECTRODE.
 - **Clamp bar, not screws through the tabs:** the capacitors block a screwdriver to D2 and D6. One bar per board, two M3 screws, with a heel strip so it does not rock.
+- **Rev B, for the TO-247s:** their bodies reach 25 mm above the board, so the heel strip is now 46 mm long and sits between them. D2 and D6 are 0.5 mm thinner: put an extra 0.5 mm
+  of silicone on their fronts, or the bar will not press them. Holes in heatsink and plate are unchanged.
 - **NTC (J903) needs its own 1000 V pad and a nylon screw**, as it sits on a live heatsink and connects to the logic.
 
 **Temperatures** (`simulation/heatsink_cases.py`: calculated, about +/-30%; base thickness, fan curve and filter losses are assumed):
 
 | Case | Room | NTC | Q2 chip | Row C |
 |---|---|---|---|---|
-| 8 x 5 A, 40% on, normal gap (125 W in the boards) | 25 C | 46 C | 61 C | 44 C |
-| Same | 35 C | 56 C | 71 C | 54 C |
-| 6 x 5 A, 50% on, normal gap | 25 C | 51 C | 70 C | 43 C |
-| 8 x 5 A, 40% on, dirty gap (18 V) that never clears (237 W) | 25 C | 66 C: stops | 95 C | 49 C |
+| 8 x 5 A, 40% on, normal gap (125 W in the boards) | 25 C | 46 C | 58 C | 44 C |
+| Same | 35 C | 56 C | 68 C | 54 C |
+| 6 x 5 A, 50% on, normal gap | 25 C | 51 C | 66 C | 43 C |
+| 8 x 5 A, 40% on, dirty gap (18 V) that never clears (237 W) | 25 C | 65 C: stops | 89 C | 49 C |
 
 **Heat limits, raised by about 10 C on 2026-12-29** so that the supply can run on hot days:
 
@@ -951,10 +973,10 @@ Drawings: [case_layout_revA.pdf](case_layout_revA.pdf) (two A3 sheets). Parts: `
   The Pico code is unchanged. A board built with 10k by mistake stops at the old, lower limits, so it fails safe.
 - Full power (8 x 5 A, 40%) now runs in rooms up to about 42 C, or 37 C if the cooling is 30% worse than calculated. 6 x 5 A at 50%: 37 C, or 31 C.
   A dirty gap that never clears still stops the cut in a room above about 22 C.
-- Q2 chip at the 70 C trip: about 100 C on a dirty gap and 136 C with the gap shorted (maximum 150 C).
-- At SW3's 85 C with the gap shorted all the time, the chip would be at about 150 C, so there is no margin left. SW3 is only the backup if the sensor, the Pico and the short timer have all failed.
+- Q2 chip at the 70 C trip: about 94 C on a dirty gap and 125 C with the gap shorted (maximum 150 C).
+- At SW3's 85 C with the gap shorted all the time, the chip would be at about 140 C, so only about 10 C is left. SW3 is only the backup if the sensor, the Pico and the short timer have all failed.
 - Heatsinks can now reach 70 C: hot enough to burn, as well as live.
-- A gap shorted without end would overheat Q2 (about 180 C). The Pico's short rule and the main board's 0.2-0.6 s timer must stop it, as designed.
+- A gap shorted without end would overheat Q2 (about 170 to 180 C). The Pico's short rule and the main board's 0.2-0.6 s timer must stop it, as designed.
 - One fan failing is not detected directly: the temperature limits catch it.
 
 **Case:** steel enclosure 600 x 600 x 250 mm with a 549 x 549 mm plate (Nonstone FT606025, about AU$307). It is the largest single cost here: a second-hand steel cabinet of
@@ -967,7 +989,7 @@ that size does as well. 4U rack cases were AU$259-279 and too cramped. Fan holes
 - Power wires from main J21-J24 to the boards: twisted, equal, 300 mm or less. The coiled 1 m + 1 m pair between C1-C3 and J1 must stay (section 32).
 - Work and electrode cables leave on the left, beside main J2.
 
-**Checked by the script:** no parts overlap, live parts 10 mm or more from earthed ones, 8.5 mm between boards, straight tool path to the clamp screws, plate holes not hidden. Ten planted faults were all caught.
+**Checked by the script:** no parts overlap, live parts 10 mm or more from earthed ones, 8.5 mm between boards, straight tool path to the clamp screws, plate holes not hidden. Thirteen planted faults were all caught.
 
 **Before buying or cutting**
 

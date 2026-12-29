@@ -12,7 +12,7 @@ STPS20200CT or MBR20200CT,STPS20200CT,D2 D6,2,8,2.40,19.20,Package_TO_SOT_THT:TO
 Littelfuse 0997010.WXN in Keystone 3568,10A DC,F1,1,4,,,Fuse:Fuseholder_Blade_Mini_Keystone_3568
 2x5 2.54mm boxed IDC header,10-way ribbon,J1,1,4,,,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
 Phoenix 1715734 or any 3-way 5.08mm,+33V / 0V / ELECTRODE,J2,1,4,,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
-IXTP30N25L2,IXTP30N25L2,Q102 Q202,2,8,14.00,112.00,Package_TO_SOT_THT:TO-220-3_Vertical
+"Vishay IRFP460PBF (or IXYS IXTH30N25L2, guaranteed for linear use)",IRFP460,Q102 Q202,2,8,4.40,35.20,Package_TO_SOT_THT:TO-247-3_Vertical
 MMBT3904,MMBT3904,Q104 Q204,2,8,,,Package_TO_SOT_SMD:SOT-23
 "0805 1% 0.125W, any make",100k,R115 R215,2,8,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
 "0805 1% 0.125W, any make",10R,R112 R212,2,8,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder

@@ -4,7 +4,7 @@ Upload one zip per board. All are 2 layers, 1.6 mm FR4, smallest track 0.25 mm, 
 
 | Zip | Board | Size | Needed | Copper | Smallest gap |
 |---|---|---|---|---|---|
-| `addon_2ch_board.zip` | 2-channel add-on, Rev B | 100 x 100 mm | **4** (order 5) | 1 oz | about 0.15 mm |
+| `addon_2ch_board.zip` | 2-channel add-on, Rev C | 100 x 100 mm | **4** (order 5) | 1 oz | about 0.15 mm |
 | `main_board.zip` | Main, Rev H | 160 x 100 mm | 1 | **2 oz preferred** | about 0.18 mm |
 | `ignition_board.zip` | Ignition, Rev A | 100 x 80 mm | 1 | 1 oz | 0.15 mm or more |
 | `control_board.zip` | Control, Rev A | 100 x 80 mm | 1 | 1 oz | 0.15 mm or more |
@@ -19,7 +19,7 @@ Upload one zip per board. All are 2 layers, 1.6 mm FR4, smallest track 0.25 mm, 
 
 - **Order and test the add-on board first**, before paying for the main board in 2 oz.
 - Print each `docs/*_board_1to1.pdf` at 100% and lay the real parts on it. Fuse holder, 15FR100E, SIP-4 modules, relays, M5 lugs and the Pico matter most.
-- Check that Q2 (IXTP30N25L2) can be bought, and test the CM200DY-12H.
+- Test the CM200DY-12H. On the first add-on board, bench-test Q2 (IRFP460) with the gap shorted: its maker does not guarantee it for this use. IXTH30N25L2 fits the same holes and is guaranteed.
 
 ## If a board changes
 

@@ -1,4 +1,4 @@
-# Case layout, Rev A (design notes section 33). One list of parts -> checks, drawings and drill table.
+# Case layout, Rev B: Q102 and Q202 are TO-247 (design notes section 33). One list of parts -> checks, drawings and drill table.
 #   python case_layout.py          checks, then writes case_layout.html (two A3 sheets) and case_drill_plate.csv
 # mm. x = right, y = up, z = from the mounting plate towards the door. Origin: bottom left corner of the 549 x 549 plate.
 import sys,os,csv,itertools
@@ -54,9 +54,15 @@ for n in('PS1 36 V LRS-600N2-36',):
 TALL=[('D103',5,23.4,5.6),('R102',24.3,33.8,9),('C1-C4',36.5,63.6,27),('D203',71,89.4,5.6),('R202',90.3,99.8,9),('U103',20.8,27.5,11),('F1',38.1,45.4,16),('J2',42,58.3,12),('U203',86.8,93.5,11)]   # J1 and its plug: unplug first
 for g in GX[1:3]:
     x=g-BX; b=[t[0] for t in TALL if t[1]-3.5<x<t[2]+3.5 and t[3]>SCREW-3.5]; ck(not b,f'clamp screw at {x:.0f} mm along the board: straight path for a 7 mm wide driver {b}')
-DEV=dict(Q102=17.05,D2=42.05,D6=56.05,Q202=83.05); ck(all(abs(g-BX-d)>=5.3+1.7 for g in GX[1:3] for d in DEV.values()),'clamp screws pass between the transistors')
-ck(abs(2*(28)-17.05-42.05)<6 and abs(2*70-56.05-83.05)<6,'each clamp screw sits midway between its two devices, so both are pressed about equally')
-ck(9.5<SCREW<21,f'clamp screw is between what the bar presses on (transistor bodies, up to 13 mm) and its heel strip (from 21 mm): bodies get {100*(23.5-SCREW)/(23.5-9.5):.0f}% of the force')
+DEV=dict(Q102=17,D2=42,D6=56,Q202=83); HALF=dict(Q102=7.94,D2=5.3,D6=5.3,Q202=7.94)      # half widths: TO-247 15.87 max, TO-220 10.6
+ck(all(abs(g-BX-d)>=HALF[n]+1.7 for g in GX[1:3] for n,d in DEV.items()),'clamp screws pass between the transistors')
+s1=(42-28)/(42-17); ck(.45<=s1<=.65,f'each clamp screw presses both its devices: Q2 gets {100*s1:.0f}% and the diode {100-100*s1:.0f}%')
+QB=(4.0,24.8); HEEL=(27,73,21,26)            # TO-247 body above the board (shoulder 4.1 + body 20.5, Vishay 91360); heel strip: along the board, heights
+ck(HEEL[0]-(17+7.94)>=1.5 and (83-7.94)-HEEL[1]>=1.5,f'heel strip ({HEEL[1]-HEEL[0]} mm long) fits between the two TO-247 bodies')
+ck(QB[0]+3<SCREW<QB[1]-3,'clamp screw height is well inside the TO-247 bodies, so the bar sits flat on them')
+ck(abs(5.02-(4.5+.5))<.1,'0.5 mm extra silicone on D2 and D6 (4.5 mm thick) brings them level with the TO-247s (5.0 mm) and the 5 mm heel')
+NTCX=83+15; ck(NTCX-4>83+7.94+2 and abs(NTCX+BX-GX[3])>=5+3+4,'NTC, 15 mm from the centre of Q202, clears its body and the spacer screw')
+ck(9.5<SCREW<21,f'clamp screw is between what the bar presses on (diode bodies, up to 13 mm) and its heel strip (from 21 mm): diode bodies get {100*(23.5-SCREW)/(23.5-9.5):.0f}% of the force')
 ck(all(abs((g-GX[0])/10.5-round((g-GX[0])/10.5))<1e-6 for g in GX),'all heatsink holes fall in the same place between fins (10.5 mm fin spacing)')
 ck(all(p['x']+p['w']/2 in(90,235,445) and p['z']>=11 and p['z']+p['d']<=131 for p in P if p['k']=='fan') and 30>=9.5 and 505<=539.5,"fans sit over the case's bottom opening (530 x 120 mm on the 200 mm deep version)")
 w=R['C1 C2 C3']; mb=R['MAIN board']; j1=(mb['x']+160-9.1,mb['y']+51); ck(j1[0]<w['x'] and w['y']-45<j1[1],f'main board J1 faces the capacitors')
@@ -87,7 +93,7 @@ def dim(a,b,c,d,t,off=1.2):
     v=abs(a-c)<.01; o=line(a,b,c,d,'#555',.18,'marker-start="url(#dm)" marker-end="url(#dm)"')
     return o+(text(a-off,(b+d)/2,t,2.4,rot=-90) if v else text((a+c)/2,b-off,t,2.4))
 DEFS='<defs><marker id="ar" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto"><path d="M0,0 L4,2 L0,4 z" fill="#0a66b8"/></marker><marker id="dm" markerWidth="5" markerHeight="5" refX="4.6" refY="2.5" orient="auto-start-reverse"><path d="M0,1 L5,2.5 L0,4 z" fill="#555"/></marker></defs>'
-def sheet(b,t): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 297" width="420mm" height="297mm" font-family="Arial">{DEFS}{rect(5,5,410,287,"none","#333",.4)}{b}{line(5,284,415,284)}{text(8,289.5,t,3.6,"start","bold")}{text(412,289.5,"EDM supply, case layout Rev A, 2026-12-29. Not built. All mm.",3,"end")}</svg>'
+def sheet(b,t): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 297" width="420mm" height="297mm" font-family="Arial">{DEFS}{rect(5,5,410,287,"none","#333",.4)}{b}{line(5,284,415,284)}{text(8,289.5,t,3.6,"start","bold")}{text(412,289.5,"EDM supply, case layout Rev B, 2026-12-29. Not built. All mm.",3,"end")}</svg>'
 def front():
     k=1/2.5; ox,oy=22,262; X=lambda x:ox+(x+24)*k; Y=lambda y:oy-(y+24)*k; o=''
     o+=rect(X(-24),Y(573),597*k,597*k,'#fafafa','#222',.7)+rect(X(0),Y(549),549*k,549*k,'#f0f0f0','#888',.2)
@@ -122,7 +128,7 @@ def side():
     for p in P:
         if p['x']>170 and p['n']!='Tray (3 mm plastic)' or p['k']=='plastic' and 'Tray' not in p['n'] or p['n'] in('CONTROL',): continue
         o+=rect(Z(p['z']),Y(p['y']+p['h']),p['d']*k,p['h']*k,COL[p['k']],'#b03024' if p['k']=='live' else '#333',.25)
-    for r in(0,1): y=ROW[r]+BY+1.6; o+=rect(Z(ZF),Y(y+4+16),4.5*k,16*k,'#333')+rect(Z(ZF+4.5),Y(y+26),6*k,20*k,'#9aa')+rect(Z(148),Y(ROW[r]+BY),14*k,14*k,'none','#2b7bb9',.5)
+    for r in(0,1): y=ROW[r]+BY+1.6; o+=rect(Z(ZF),Y(y+24.6),5*k,20.5*k,'#333')+rect(Z(ZF+5),Y(y+26),6*k,20*k,'#9aa')+rect(Z(148),Y(ROW[r]+BY),14*k,14*k,'none','#2b7bb9',.5)
     o+=line(Z(200),Y(90),Z(200),Y(345),'#2b7bb9',1)+text(Z(207),Y(215),'plastic cover: LIVE 120 V',2.3,rot=-90,c='#a01810')
     for y0,y1 in((-55,-26),(30,88),(345,440),(552,592)): o+=arrow(Z(70 if y0<0 else 32),Y(y0),Z(70 if y0<0 else 32),Y(y1))
     for n,z,y,t in(('',95,-15,'fan'),('',32,130,'A'),('',32,215,'B'),('',32,300,'C'),('',92,400,'MAIN'),('',88,497,'IGN'),('',78,300,'IGBT')): o+=text(Z(z),Y(y),t,2.5)
@@ -138,8 +144,9 @@ def module():
     o+=rect(X(0),Y(75),HW,75,'#f6c9c4','#b03024',.4)
     for i in range(15): o+=rect(X(.0+i*10.5),Y(75),2.5,75,'none','#c99',.15,'stroke-dasharray="1 1"') if i*10.5+2.5<=HW else ''
     y0=BY+1.6; o+=rect(X(BX),Y(y0),100,1.6,'#2e7d32')+text(X(BX+50),Y(BY)+3.4,'board 100 mm, underside at 24 from the lower edge',2.5)
-    for n,x in DEV.items(): o+=rect(X(BX+x-5),Y(y0+19.5),10,15.7,'#444')+text(X(BX+x),Y(y0+22.5),n,2.6,w='bold')
-    o+=rect(X(BX+56.05-7),Y(y0+21.5),14,19.5,'none','#0a66b8',.5,'stroke-dasharray="1.5 .8"')
+    for n,x in DEV.items(): o+=(rect(X(BX+x-7.85),Y(y0+24.6),15.7,20.5,'#444')+text(X(BX+x),Y(y0+28),n,2.6,w='bold')) if n[0]=='Q' else rect(X(BX+x-5),Y(y0+19.5),10,15.7,'#444')+text(X(BX+x),Y(y0+28),n,2.6,w='bold')
+    o+=rect(X(BX+HEEL[0]),Y(y0+26),HEEL[1]-HEEL[0],5,'#cfe6f5','#2b7bb9',.3)
+    o+=rect(X(BX+56-7),Y(y0+21.5),14,19.5,'none','#0a66b8',.5,'stroke-dasharray="1.5 .8"')
     o+=rect(X(BX+5),Y(y0+26),90,20,'#cdd3d8','#333',.4,'fill-opacity=".72"')+text(X(BX+8),Y(y0+11.5),'',2)
     for g in GX[1:3]: o+=f'<circle cx="{X(g)}" cy="{Y(y0+SCREW)}" r="1.7" fill="#fff" stroke="#000" stroke-width=".4"/>'+text(X(g),Y(y0+SCREW)+5.2,'M3',2.2)
     for g in(GX[0],GX[3]):
@@ -157,22 +164,22 @@ def endview():
     o+=rect(Z(-8),Y(82),2,94,'#888')+rect(Z(-6),Y(80),1,90,'#cfe6f5','#2b7bb9',.2)+text(Z(-9.5),Y(38),'steel mounting plate',2.4,rot=-90)
     o+=rect(Z(0),Y(75),44,75,'#fbe3e0','#b03024',.3)+rect(Z(44),Y(75),5,75,'#f6c9c4','#b03024',.4)+text(Z(20),Y(36),'fins',2.8)+text(Z(20),Y(32),'(air goes up)',2.4)+arrow(Z(10),Y(18),Z(10),Y(30))
     for y in(8,67): o+=rect(Z(-6),Y(y+2.75),50,5.5,'#fff','#333',.3)+rect(Z(49),Y(y+2.7),2.2,5.4,'#fff','#333',.3)
-    y0=BY+1.6; o+=rect(Z(49),Y(y0),100,1.6,'#2e7d32')+rect(Z(49),Y(y0+19.5),4.5,15.7,'#444')+line(Z(51.5),Y(y0+4),Z(51.5),Y(y0),'#777',.6)+rect(Z(54),Y(y0+26),6,20,'#cdd3d8','#333',.3)+rect(Z(49),Y(y0+26),5,5,'#cfe6f5','#2b7bb9',.3)
+    y0=BY+1.6; o+=rect(Z(49),Y(y0),100,1.6,'#2e7d32')+rect(Z(49),Y(y0+24.6),5,20.5,'#444')+line(Z(51.5),Y(y0+4),Z(51.5),Y(y0),'#777',.6)+rect(Z(54),Y(y0+26),6,20,'#cdd3d8','#333',.3)+rect(Z(49),Y(y0+26),5,5,'none','#2b7bb9',.4,'stroke-dasharray="1 .6"')
     o+=line(Z(38),Y(y0+SCREW),Z(63),Y(y0+SCREW),'#000',1.1)+rect(Z(41.5),Y(y0+16.2),2.4,5.5,'#777')+rect(Z(60),Y(y0+16.2),3,5.5,'#777')
     o+=rect(Z(62),Y(y0+19),26.5,11,'#d66','#333',.2)+rect(Z(73),Y(y0+25),27,12.5,'#58a','#333',.2,'fill-opacity=".6"')
     o+=arrow(Z(146),Y(y0+SCREW),Z(66),Y(y0+SCREW),'#0a66b8',.5)+text(Z(122),Y(y0+16),'long 2.5 mm hex key',2.4,c='#0a66b8')
     o+=rect(Z(140),Y(BY),15,2,'#cfe6f5','#2b7bb9',.3)+rect(Z(140),Y(BY),2,15,'#cfe6f5','#2b7bb9',.3)+text(Z(128),Y(BY-10),'15 x 15 plastic angle',2.4,'end')+text(Z(128),Y(BY-13.5),'under both boards, at H3 and H4',2.4,'end')+line(Z(129),Y(BY-10),Z(139),Y(BY-6),'#777',.15)
-    for (a,b,t,c,d) in((57,70.5,'clamp bar: aluminium 20 x 6 x 90 mm',57,y0+25),(57,66,'heel: 5 x 5 mm plastic strip',51.5,y0+24),(57,75,'nylon M3 screw into a nylon spacer',51,67)): o+=text(Z(a+14),Y(b),t,2.4,'start')+line(Z(a+13),Y(b)-.8,Z(c),Y(d),'#777',.15)
+    for (a,b,t,c,d) in((57,70.5,'clamp bar: aluminium 20 x 6 x 90 mm',57,y0+25),(57,66,'heel: 5 x 5 x 46 mm plastic strip, between Q102 and Q202',51.5,y0+24),(57,75,'nylon M3 screw into a nylon spacer',51,67)): o+=text(Z(a+14),Y(b),t,2.4,'start')+line(Z(a+13),Y(b)-.8,Z(c),Y(d),'#777',.15)
     o+=dim(Z(-6),Y(-6),Z(0),Y(-6),'6')+dim(Z(0),Y(-6),Z(49),Y(-6),'49')+dim(Z(49),Y(-6),Z(149),Y(-6),'100')
     return o
 N2=['Making and fitting one board module (make four)',
 '1. Cut the 300 mm heatsink across its 75 mm width, midway between two fins, as near the middle as the fins allow. File the edge smooth. Air must run along the fins, bottom to top.',
 '2. Measure the base thickness (assumed 5 mm). Mark the holes from the real fins: every hole must come out in the middle of a gap. Keep the 42 mm steps; slide the board to suit. Drill 3.4 mm and deburr.',
 '3. Thin thermal paste under Q102, D2 and Q202. D6: a silicone or mica pad 1.5 mm larger all round (14 x 20 mm), no paste. D6 is the ELECTRODE: touching the heatsink shorts it to the bus.',
-'4. Lay a 0.5 mm silicone strip and the bar across the four plastic bodies, with the 5 mm heel strip under its outer edge so it cannot rock. Two M3 x 25 steel screws, spring washers, nuts between the fins. About 0.3 Nm. Live.',
+'4. Stick 0.5 mm silicone on the fronts of D2 and D6 (4.5 mm thick; Q102 and Q202 are 5 mm). Put the 5 x 5 x 46 mm heel strip between Q102 and Q202, then a full 0.5 mm silicone strip and the bar. Two M3 x 25 screws, 0.3 Nm. Live.',
 '5. Before fitting power: meter from D6 tab to heatsink must read open (or a diode drop one way). Heatsink to steel plate and to its neighbours must read open.',
 '6. Spacers: four nylon M3 hex, 50 mm in all (6 mm gap + 49 mm heatsink - base). Nylon screws on the heatsink side, steel at the plate. Put 1 mm plastic sheet on the plate behind all four halves.',
-'7. NTC (main J903): on half 4, 15 mm beside Q202, over an insulating pad rated 1000 V or more, held by a nylon screw. The heatsink is live and the NTC wires go to the logic.',
+'7. NTC (main J903): on half 4, 15 mm from the centre of Q202, over an insulating pad rated 1000 V or more, held by a nylon screw. The heatsink is live and the NTC wires go to the logic.',
 '8. SW3 (85 C) on half 4 as well: its contacts are insulated from its metal cap, but its mounting tab becomes live. SW4 (90 C) on heatsink C beside the 75 ohm resistor.',
 'Heatsink C is not cut. It carries only parts with insulated bases (IGBT module, R1, 75 ohm), so bolt it down with metal spacers and earth it. Paste under all three.',
 'IGBT module: measure yours (space allowed 110 x 64 mm). M5 screws tapped into the base if it is 5 mm or thicker, otherwise into 8 mm wide steel strips slid between the fins.']
@@ -181,8 +188,8 @@ y=147
 for i,t in enumerate(N2):
     s2+=text(12,y,t,3.6 if i==0 else 3.05,'start','bold' if i==0 else 'normal'); y+=7 if i==0 else 6.1
 s2+=text(12,y+4,'Predicted temperatures (calculated, about +/-30%, not measured). Limits: Pico stops at 64 C, main board trips at 70 C, thermostat 85 C.',3.2,'start','bold'); y+=10
-T=[('','Room','NTC reads','Q2 chip','IGBT row'),('8 x 5 A at 40% on, normal gap','25 C','46 C','61 C','44 C'),('same','35 C','56 C','71 C','54 C'),('8 x 5 A at 40% on, dirty gap that never clears','25 C','66 C: stops','95 C','49 C'),('Both fans stopped, normal gap','25 C','over 51 C and climbing: stops','over 65 C','')]
+T=[('','Room','NTC reads','Q2 chip','IGBT row'),('8 x 5 A at 40% on, normal gap','25 C','46 C','58 C','44 C'),('same','35 C','56 C','68 C','54 C'),('8 x 5 A at 40% on, dirty gap that never clears','25 C','65 C: stops','89 C','49 C'),('Both fans stopped, normal gap','25 C','over 50 C and climbing: stops','over 62 C','')]
 for i,r in enumerate(T):
     for x,t in zip((12,120,150,195,230),r): s2+=text(x,y+i*5.2,t,2.9,'start','bold' if i==0 else 'normal')
-open('case_layout.html','w',encoding='utf8').write('<!doctype html><meta charset="utf-8"><title>EDM supply case layout Rev A</title><style>@page{size:420mm 297mm;margin:0}body{margin:0}svg{display:block;page-break-after:always}svg:last-child{page-break-after:auto}</style>'+sheet(s1,'Sheet 1: where everything goes')+sheet(s2,'Sheet 2: channel board modules'))
+open('case_layout.html','w',encoding='utf8').write('<!doctype html><meta charset="utf-8"><title>EDM supply case layout Rev B</title><style>@page{size:420mm 297mm;margin:0}body{margin:0}svg{display:block;page-break-after:always}svg:last-child{page-break-after:auto}</style>'+sheet(s1,'Sheet 1: where everything goes')+sheet(s2,'Sheet 2: channel board modules'))
 print('written: case_layout.html, case_drill_plate.csv')

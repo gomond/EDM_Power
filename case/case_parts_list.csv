@@ -8,8 +8,8 @@ Plastic sheet,1,"3 mm polycarbonate, about 1.2 x 0.6 m: two side panels 570 x 20
 Insulating sheet,1,"1 mm polycarbonate or similar, 311 x 175 mm, on the plate behind the live heatsinks",5,estimate
 Plastic angle,2,"15 x 15 x 2 mm, 311 mm long, under the outer edge of the boards",3,estimate
 Clamp bars,4,"Aluminium flat 20 x 6 x 90 mm, two 3.4 mm holes 42 mm apart, 11 mm from the outer edge",2,estimate
-Heel strips,4,"5 x 5 x 90 mm polycarbonate or acrylic, notched round the two screws if needed",1,estimate
-Silicone strip,4,"0.5 mm silicone rubber, 20 x 90 mm, under the clamp bars",1,estimate
+Heel strips,4,"5 x 5 x 46 mm polycarbonate or acrylic, fits between Q102 and Q202",1,estimate
+Silicone strip,4,"0.5 mm silicone rubber, 20 x 90 mm, under the clamp bars, plus two 10 x 10 mm pieces for the fronts of D2 and D6",1,estimate
 D6 pads,4,"Silicone or mica insulating pad, 14 x 20 mm or larger, 1000 V or more",1,estimate
 NTC pad,1,"Insulating pad 1000 V or more, and a nylon M3 screw, for the NTC on the live heatsink",1,estimate
 Nylon spacers,16,"M3 hex nylon, 50 mm in all (for example 2 x 25), with nylon M3 screws on the heatsink side",1,estimate

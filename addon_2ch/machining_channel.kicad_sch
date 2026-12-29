@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "EDM machining channel (5 A)")
-		(date "2026-12-28")
-		(rev "B")
+		(date "2026-12-29")
+		(rev "C")
 		(comment 1 "DRAFT - simulated with generic models, not built. TBD parts still to be selected")
 	)
 	(lib_symbols
@@ -7316,7 +7316,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IXTP30N25L2"
+		(property "Value" "IRFP460"
 			(at 365.76 63.5 0)
 			(effects
 				(font
@@ -7325,7 +7325,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+		(property "Footprint" "Package_TO_SOT_THT:TO-247-3_Vertical"
 			(at 360.68 63.5 0)
 			(hide yes)
 			(effects
@@ -7345,7 +7345,7 @@
 				(justify left)
 			)
 		)
-		(property "Part" "IXTP30N25L2"
+		(property "Part" "IRFP460PBF"
 			(at 360.68 63.5 0)
 			(hide yes)
 			(effects
@@ -9321,7 +9321,7 @@
 			)
 		)
 	)
-	(text "NOTES\n1. OFF high = channel off. HOLD high = keep the stored gate level. Both default high if U4 loses its input supply.\n2. U7 switches Q2's gate between VLVL and ELECTRODE, and opens if +5F is lost (R6 then holds Q2 off). The cable resonance is outside the trim loop.\n3. Set current = V(IREF) / R2. V(IREF) = 5 V x duty x 300/2300, so 5 A needs about 77% duty and 100% gives about 6.5 A.\n4. Take HOLD low only late in the pulse, after the current has settled, and high again before OFF goes high.\n    If a pulse is too short to reach full current, leave HOLD high for that pulse.\n5. U8 blocks trimming while the channel is off. Q4 limits a runaway to about 9 A cold, 7 A hot. D5 must stay 9.1 V: Q2 can need 8 V on VLVL.\n6. D3 clamps at about 219 V, so Q2 must be 250 V and rated for linear mode. Its tab is the drain (MACH_BUS, up to about 120 V).\n7. U4 and U3 see fast steps of about 100 V: check their dV/dt immunity.\n8. Decoupling: C3 at U2, C10 at U7, C8 at U4, C11 at U6/U8, C7 at U4 pin 1. Kelvin-connect SN at R2.\n9. FAULT goes high if the average current passes about 3.1 A (normal maximum about 2.75 A), or if the floating supply fails."
+	(text "NOTES\n1. OFF high = channel off. HOLD high = keep the stored gate level. Both default high if U4 loses its input supply.\n2. U7 switches Q2's gate between VLVL and ELECTRODE, and opens if +5F is lost (R6 then holds Q2 off). The cable resonance is outside the trim loop.\n3. Set current = V(IREF) / R2. V(IREF) = 5 V x duty x 300/2300, so 5 A needs about 77% duty and 100% gives about 6.5 A.\n4. Take HOLD low only late in the pulse, after the current has settled, and high again before OFF goes high.\n    If a pulse is too short to reach full current, leave HOLD high for that pulse.\n5. U8 blocks trimming while the channel is off. Q4 limits a runaway to about 9 A cold, 7 A hot. D5 must stay 9.1 V: Q2 can need 8 V on VLVL.\n6. D3 clamps at about 219 V, so Q2 must be 250 V or more. IRFP460 is not guaranteed for linear use: bench-test it. IXTH30N25L2 is. Its tab is the drain (MACH_BUS, up to about 120 V).\n7. U4 and U3 see fast steps of about 100 V: check their dV/dt immunity.\n8. Decoupling: C3 at U2, C10 at U7, C8 at U4, C11 at U6/U8, C7 at U4 pin 1. Kelvin-connect SN at R2.\n9. FAULT goes high if the average current passes about 3.1 A (normal maximum about 2.75 A), or if the floating supply fails."
 		(exclude_from_sim no)
 		(at 223.52 124.46 0)
 		(effects

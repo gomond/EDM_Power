@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "EDM 2-channel add-on board (2 x 5 A)")
-		(date "2026-12-28")
-		(rev "B")
+		(date "2026-12-29")
+		(rev "C")
 		(comment 1 "DRAFT - simulated with generic models, not built. TBD parts still to be selected")
 	)
 	(lib_symbols
@@ -5351,7 +5351,7 @@
 			)
 		)
 	)
-	(text "NOTES\n1. Four identical boards make 8 channels. Channel A parts are 101 and up, B 201 and up.\n2. 0VP is the power return, GND is the signal ground. Do NOT join them on this board:\n    they meet on the main board, so pulse current stays out of the ribbon.\n3. C2 to C4: 63 V low-ESR, rated 2 A ripple or more each. Fit all three.\n    Without them the 35 V feed resonates with the pulses.\n4. R2 to R4 turn the channels off if a signal wire is loose.\n5. Heatsink: the tabs of Q102, Q202 and D2 are all MACH_BUS and can share it without\n    insulators. D6's tab is ELECTRODE: insulate it. The heatsink is live, up to 120 V.\n6. F1 is a 58 V MINI blade fuse (Littelfuse 0997). A 32 V car fuse is not suitable.\n7. D1 lit means the capacitors are still charged.\n8. Each part's 'Part' field holds the chosen part number."
+	(text "NOTES\n1. Four identical boards make 8 channels. Channel A parts are 101 and up, B 201 and up.\n2. 0VP is the power return, GND is the signal ground. Do NOT join them on this board:\n    they meet on the main board, so pulse current stays out of the ribbon.\n3. C2 to C4: 63 V low-ESR, rated 2 A ripple or more each. Fit all three.\n    Without them the 35 V feed resonates with the pulses.\n4. R2 to R4 turn the channels off if a signal wire is loose.\n5. Heatsink: the tabs of Q102, Q202 and D2 are all MACH_BUS and can share it without\n    insulators. D6's tab is ELECTRODE: insulate it. The heatsink is live, up to 120 V. Q102 and Q202 are TO-247:\n    IRFP460PBF, or IXTH30N25L2 (guaranteed for linear use) with the same pins.\n6. F1 is a 58 V MINI blade fuse (Littelfuse 0997). A 32 V car fuse is not suitable.\n7. D1 lit means the capacitors are still charged.\n8. Each part's 'Part' field holds the chosen part number."
 		(exclude_from_sim no)
 		(at 157.48 104.14 0)
 		(effects
