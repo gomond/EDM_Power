@@ -1031,3 +1031,12 @@ Same script and folder. Main 77 parts, ignition 29, control 52. **Not uploaded, 
 - Different maker, same type: LM339DR2G and LM393DR2G (onsemi, not TI), 10k7 is Yageo. C905 is 4.7 nF Fenghua.
 - Not confirmed: rotation of SOT-223 (U2), SMA (D2), SMB (D1) and the 4x0603 arrays (RN1-RN5), all on the control board. The table values used were wrong once before (SOT-89), so check them in JLCPCB's preview.
   The SOIC and SOT-23 rotations were right on the add-on board.
+
+### JLCPCB production file for the add-on board (checked 2026-12-29)
+
+File `addon_2ch_board_Y14.zip` compared with our Gerbers: the copy JLCPCB received is identical, and its adjusted version is good to confirm.
+
+- Copper on both sides matches within 0.025 mm: same separate copper areas (143 front, 67 back), none joined, split or lost. All 268 holes are there. Part holes are drilled 0.13 to 0.17 mm larger to allow for plating.
+- JLCPCB added two 1.15 mm holes in opposite corners (1.56, 98.44) and (98.44, 1.56) mm, for holding the board in assembly. They are 3.7 mm or more from any copper.
+- Mask is held back at the board edge and transistor outlines are trimmed there. Both are normal.
+- This covers the bare board only. The parts placement picture is a separate check.
