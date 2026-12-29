@@ -1021,4 +1021,13 @@ One zip per board in `gerbers/`, with previews. Order details: [gerbers/README.m
   Found and fixed: U105 and U205 (SOT-89) were half a turn out and 0.64 mm too far from their leg pads. The script now corrects both. The preview is a guide: JLCPCB's own placement picture after ordering is the final check.
 - Quote: 5 bare boards, 2 of them assembled, Economic, lead-free HASL: A$122.51 before shipping (parts A$60.99, extended part fees A$37.83, setup and stencil A$14.98, bare boards A$6.66).
 - Set "Confirm Production file" and "Confirm Parts Placement" to Yes, each with "Do not confirm automatically" ticked: without the tick JLCPCB goes ahead after 48 and 72 hours. The page forgets some settings after sign-in.
-- Main, ignition and control boards: not done yet.
+
+### Assembly files for the main, ignition and control boards (2026-12-29)
+
+Same script and folder. Main 77 parts, ignition 29, control 52. **Not uploaded, quoted or ordered.**
+
+- Checked: every reference and value agrees with the schematic, every position with KiCad's own export, and stock numbers, values and sizes were read from JLCPCB's live parts pages.
+- R909 is left for hand soldering: only 2 in stock.
+- Different maker, same type: LM339DR2G and LM393DR2G (onsemi, not TI), 10k7 is Yageo. C905 is 4.7 nF Fenghua.
+- Not confirmed: rotation of SOT-223 (U2), SMA (D2), SMB (D1) and the 4x0603 arrays (RN1-RN5), all on the control board. The table values used were wrong once before (SOT-89), so check them in JLCPCB's preview.
+  The SOIC and SOT-23 rotations were right on the add-on board.
